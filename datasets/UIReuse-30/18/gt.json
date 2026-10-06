@@ -1,0 +1,13 @@
+{
+ "set": "UIReuse30",
+ "page": 18,
+ "components": [
+  "VvHealthTaskEditor",
+  "VvHealthCheckInDialog"
+ ],
+ "english_names": [
+  "EditTaskComponent",
+  "TaskClockDialog"
+ ],
+ "note": "Ground truth maps the design-file components onto library components (not from the vcl library)"
+}

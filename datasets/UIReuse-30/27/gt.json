@@ -1,0 +1,13 @@
+{
+ "set": "UIReuse30",
+ "page": 27,
+ "components": [
+  "VvHobbyMultiSelectDialog",
+  "VvCommunityBottomTabs"
+ ],
+ "english_names": [
+  "HobbyMultiSelectDialog",
+  "TabContentView"
+ ],
+ "note": ""
+}

@@ -1,0 +1,51 @@
+{
+  "candidate_id": "cart_checkout_statistics",
+  "display_name": "StatisticsView",
+  "repository": "codelab-shopping-cart-v2",
+  "group": "commerce_transaction",
+  "category": "cart_checkout_bar",
+  "grade": "A",
+  "original_source": "upstream_code/codelab-shopping-cart-v2/entry/src/main/ets/pages/Index.ets",
+  "original_snapshot": "variants/cart_checkout_statistics/original/Index.ets",
+  "preview_status": "context_only",
+  "preview_files": [
+    "variants/cart_checkout_statistics/preview/StatisticsView.png"
+  ],
+  "dependency_flags": [
+    "global_state",
+    "system_kit",
+    "media_runtime"
+  ],
+  "relative_imports": [],
+  "resources": [
+    "app.color.background_color",
+    "app.media.1",
+    "app.media.2",
+    "app.media.3",
+    "app.media.4",
+    "app.media.5",
+    "app.type.name",
+    "sys.symbol.minus_circle",
+    "sys.symbol.plus_circle",
+    "sys.symbol.trash",
+    "sys.type.resource_id",
+    "资源路径"
+  ],
+  "migration_status": "api23_verified",
+  "adapted_source": "variants/cart_checkout_statistics/adapted/FourthVisualVariants.ets",
+  "adapter_source": null,
+  "api23_compile": "passed",
+  "visual_preservation": "layout_tree_and_style_behavior_preserved",
+  "adaptation_note": "export the struct and expose selected state, total price, count and checkout callback",
+  "adapted_component": "VvCartCheckout",
+  "adapter_component": null,
+  "compile_log": "validation/remove_no_preview_compile.log",
+  "dependency_decoupling": "移除购物车全局统计；全选、金额、数量和结算事件由宿主传入。",
+  "resource_strategy": "原截图和源码资源引用保留在变体包；运行期图片/文案使用 ResourceStr 参数注入，避免依赖原 App 的资源命名空间。",
+  "verification": {
+    "api": 23,
+    "assemble_hap": "passed",
+    "preview_build": "passed",
+    "preview_screenshot": "existing"
+  }
+}

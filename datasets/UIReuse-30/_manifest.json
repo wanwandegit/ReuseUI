@@ -1,0 +1,516 @@
+[
+ {
+  "id": 1,
+  "set": "UIReuse30",
+  "page": "01",
+  "design_sketch": "01/design.sketch",
+  "design_png": "01/design.png",
+  "gt_json": "01/gt.json",
+  "gt_components": [
+   "VvWaterSearch",
+   "VvCartProductItem",
+   "VvCartCheckout"
+  ],
+  "english_names": [
+   "SearchComponent",
+   "ProductItemView",
+   "StatisticsView"
+  ],
+  "note": ""
+ },
+ {
+  "id": 2,
+  "set": "UIReuse30",
+  "page": "02",
+  "design_sketch": "02/design.sketch",
+  "design_png": "02/design.png",
+  "gt_json": "02/gt.json",
+  "gt_components": [
+   "VvConversationItem",
+   "VvConversationComposer",
+   "VvPieChatBubble"
+  ],
+  "english_names": [
+   "ConversationItem",
+   "ConversationDetailBottom",
+   "PieChatMessageBubble"
+  ],
+  "note": ""
+ },
+ {
+  "id": 3,
+  "set": "UIReuse30",
+  "page": "03",
+  "design_sketch": "03/design.sketch",
+  "design_png": "03/design.png",
+  "gt_json": "03/gt.json",
+  "gt_components": [
+   "VvMusicPlayList",
+   "VvMusicAlbumHeader"
+  ],
+  "english_names": [
+   "PlayList",
+   "AlbumComponent"
+  ],
+  "note": ""
+ },
+ {
+  "id": 4,
+  "set": "UIReuse30",
+  "page": "04",
+  "design_sketch": "04/design.sketch",
+  "design_png": "04/design.png",
+  "gt_json": "04/gt.json",
+  "gt_components": [
+   "VvLoginBrandHeader",
+   "VvLoginFormPanel"
+  ],
+  "english_names": [
+   "LoginTitle",
+   "LoginBottom"
+  ],
+  "note": ""
+ },
+ {
+  "id": 5,
+  "set": "UIReuse30",
+  "page": "05",
+  "design_sketch": "05/design.sketch",
+  "design_png": "05/design.png",
+  "gt_json": "05/gt.json",
+  "gt_components": [
+   "VvNewsTabBar",
+   "VvNewsCard",
+   "VvCommunityBottomTabs"
+  ],
+  "english_names": [
+   "NewsTabBar",
+   "NewsItem",
+   "TabContentView"
+  ],
+  "note": ""
+ },
+ {
+  "id": 6,
+  "set": "UIReuse30",
+  "page": "06",
+  "design_sketch": "06/design.sketch",
+  "design_png": "06/design.png",
+  "gt_json": "06/gt.json",
+  "gt_components": [
+   "VvWeekCalendar",
+   "VvHealthTaskList",
+   "VvCommunitySearchBar"
+  ],
+  "english_names": [
+   "WeekCalendarComponent",
+   "TaskListComponent",
+   "SearchBarView"
+  ],
+  "note": ""
+ },
+ {
+  "id": 7,
+  "set": "UIReuse30",
+  "page": "07",
+  "design_sketch": "07/design.sketch",
+  "design_png": "07/design.png",
+  "gt_json": "07/gt.json",
+  "gt_components": [
+   "VvCommunitySearchBar"
+  ],
+  "english_names": [
+   "SearchBarView"
+  ],
+  "note": ""
+ },
+ {
+  "id": 8,
+  "set": "UIReuse30",
+  "page": "08",
+  "design_sketch": "08/design.sketch",
+  "design_png": "08/design.png",
+  "gt_json": "08/gt.json",
+  "gt_components": [
+   "VvPedometerCurrentSituation",
+   "VvCommunityBottomTabs"
+  ],
+  "english_names": [
+   "CurrentSituation",
+   "TabContentView"
+  ],
+  "note": ""
+ },
+ {
+  "id": 9,
+  "set": "UIReuse30",
+  "page": "09",
+  "design_sketch": "09/design.sketch",
+  "design_png": "09/design.png",
+  "gt_json": "09/gt.json",
+  "gt_components": [
+   "VvHealthTargetTimePicker"
+  ],
+  "english_names": [
+   "TargetSettingDialog"
+  ],
+  "note": ""
+ },
+ {
+  "id": 10,
+  "set": "UIReuse30",
+  "page": "10",
+  "design_sketch": "10/design.sketch",
+  "design_png": "10/design.png",
+  "gt_json": "10/gt.json",
+  "gt_components": [
+   "VvLoginFormPanel"
+  ],
+  "english_names": [],
+  "note": "Ground truth verified against the component list in the design file"
+ },
+ {
+  "id": 11,
+  "set": "UIReuse30",
+  "page": "11",
+  "design_sketch": "11/design.sketch",
+  "design_png": "11/design.png",
+  "gt_json": "11/gt.json",
+  "gt_components": [
+   "VvScanPickerDialog",
+   "VvWaterClassify"
+  ],
+  "english_names": [
+   "PickerDialog",
+   "ClassifyComponent"
+  ],
+  "note": "Ground truth maps the design-file components onto library components (not from the vcl library)"
+ },
+ {
+  "id": 12,
+  "set": "UIReuse30",
+  "page": "12",
+  "design_sketch": "12/design.sketch",
+  "design_png": "12/design.png",
+  "gt_json": "12/gt.json",
+  "gt_components": [
+   "VvNewsRefreshLoadState",
+   "VvLoginBrandHeader",
+   "VvLoginFormPanel"
+  ],
+  "english_names": [
+   "CustomRefreshLoadLayout",
+   "LoginTitle",
+   "LoginBottom"
+  ],
+  "note": "Ground truth maps the design-file components onto library components (not from the vcl library)"
+ },
+ {
+  "id": 13,
+  "set": "UIReuse30",
+  "page": "13",
+  "design_sketch": "13/design.sketch",
+  "design_png": "13/design.png",
+  "gt_json": "13/gt.json",
+  "gt_components": [
+   "VvVideoShortcutStrip",
+   "VvCommunityBottomTabs",
+   "VvMovieSort"
+  ],
+  "english_names": [
+   "IconView",
+   "TabContentView",
+   "MovieSort"
+  ],
+  "note": "Ground truth maps the design-file components onto library components (not from the vcl library)"
+ },
+ {
+  "id": 14,
+  "set": "UIReuse30",
+  "page": "14",
+  "design_sketch": "14/design.sketch",
+  "design_png": "14/design.png",
+  "gt_json": "14/gt.json",
+  "gt_components": [
+   "VvCommunitySearchBar",
+   "VvMusicMiniPlayer"
+  ],
+  "english_names": [
+   "SearchBarView",
+   "Player"
+  ],
+  "note": "Ground truth maps the design-file components onto library components (not from the vcl library)"
+ },
+ {
+  "id": 15,
+  "set": "UIReuse30",
+  "page": "15",
+  "design_sketch": "15/design.sketch",
+  "design_png": "15/design.png",
+  "gt_json": "15/gt.json",
+  "gt_components": [
+   "VvMusicControlArea",
+   "VvLinkageClassifyItem",
+   "VvRankingTitle"
+  ],
+  "english_names": [
+   "ControlAreaComponent",
+   "ClassifyItem",
+   "TitleComponent"
+  ],
+  "note": "Ground truth maps the design-file components onto library components (not from the vcl library)"
+ },
+ {
+  "id": 16,
+  "set": "UIReuse30",
+  "page": "16",
+  "design_sketch": "16/design.sketch",
+  "design_png": "16/design.png",
+  "gt_json": "16/gt.json",
+  "gt_components": [
+   "VvRecommendedVideoGrid",
+   "VvCommunityBottomTabs"
+  ],
+  "english_names": [
+   "RecommendedVideo",
+   "TabContentView"
+  ],
+  "note": "Ground truth maps the design-file components onto library components (not from the vcl library)"
+ },
+ {
+  "id": 17,
+  "set": "UIReuse30",
+  "page": "17",
+  "design_sketch": "17/design.sketch",
+  "design_png": "17/design.png",
+  "gt_json": "17/gt.json",
+  "gt_components": [
+   "VvNewsRefreshLoadState",
+   "VvWaterSwiper",
+   "VvCampusZoneCarousel"
+  ],
+  "english_names": [
+   "CustomRefreshLoadLayout",
+   "SwiperComponent",
+   "Zones"
+  ],
+  "note": "Ground truth maps the design-file components onto library components (not from the vcl library)"
+ },
+ {
+  "id": 18,
+  "set": "UIReuse30",
+  "page": "18",
+  "design_sketch": "18/design.sketch",
+  "design_png": "18/design.png",
+  "gt_json": "18/gt.json",
+  "gt_components": [
+   "VvHealthTaskEditor",
+   "VvHealthCheckInDialog"
+  ],
+  "english_names": [
+   "EditTaskComponent",
+   "TaskClockDialog"
+  ],
+  "note": "Ground truth maps the design-file components onto library components (not from the vcl library)"
+ },
+ {
+  "id": 19,
+  "set": "UIReuse30",
+  "page": "19",
+  "design_sketch": "19/design.sketch",
+  "design_png": "19/design.png",
+  "gt_json": "19/gt.json",
+  "gt_components": [
+   "VvCampusImageDialog"
+  ],
+  "english_names": [
+   "ImageView"
+  ],
+  "note": "Ground truth maps the design-file components onto library components (not from the vcl library)"
+ },
+ {
+  "id": 20,
+  "set": "UIReuse30",
+  "page": "20",
+  "design_sketch": "20/design.sketch",
+  "design_png": "20/design.png",
+  "gt_json": "20/gt.json",
+  "gt_components": [
+   "VvMineSettingItem",
+   "VvLotteryWheel"
+  ],
+  "english_names": [
+   "MineItem",
+   "LotteryWheelCanvas"
+  ],
+  "note": "Ground truth maps the design-file components onto library components (not from the vcl library)"
+ },
+ {
+  "id": 21,
+  "set": "UIReuse30",
+  "page": "21",
+  "design_sketch": "21/design.sketch",
+  "design_png": "21/design.png",
+  "gt_json": "21/gt.json",
+  "gt_components": [
+   "VvDynamicRecordList",
+   "VvBirthDatePickerDialog"
+  ],
+  "english_names": [
+   "MoreRecord",
+   "BirthDatePickerDialog"
+  ],
+  "note": ""
+ },
+ {
+  "id": 22,
+  "set": "UIReuse30",
+  "page": "22",
+  "design_sketch": "22/design.sketch",
+  "design_png": "22/design.png",
+  "gt_json": "22/gt.json",
+  "gt_components": [
+   "VvCommunitySearchBar",
+   "VvBipolarSlider"
+  ],
+  "english_names": [
+   "SearchBarView",
+   "SliderComponent"
+  ],
+  "note": ""
+ },
+ {
+  "id": 23,
+  "set": "UIReuse30",
+  "page": "23",
+  "design_sketch": "23/design.sketch",
+  "design_png": "23/design.png",
+  "gt_json": "23/gt.json",
+  "gt_components": [
+   "VvPedometerCompletion",
+   "VvScanLineIndicator"
+  ],
+  "english_names": [
+   "CompletionStatus",
+   "ScanLine"
+  ],
+  "note": ""
+ },
+ {
+  "id": 24,
+  "set": "UIReuse30",
+  "page": "24",
+  "design_sketch": "24/design.sketch",
+  "design_png": "24/design.png",
+  "gt_json": "24/gt.json",
+  "gt_components": [
+   "VvCommunityHotTitle",
+   "VvCommunityBottomTabs"
+  ],
+  "english_names": [
+   "HotTitleView",
+   "TabContentView"
+  ],
+  "note": ""
+ },
+ {
+  "id": 25,
+  "set": "UIReuse30",
+  "page": "25",
+  "design_sketch": "25/design.sketch",
+  "design_png": "25/design.png",
+  "gt_json": "25/gt.json",
+  "gt_components": [
+   "VvMineProfileHeader",
+   "VvCropRatioSelector"
+  ],
+  "english_names": [
+   "MineTitleView",
+   "CropRatioSelector"
+  ],
+  "note": ""
+ },
+ {
+  "id": 26,
+  "set": "UIReuse30",
+  "page": "26",
+  "design_sketch": "26/design.sketch",
+  "design_png": "26/design.png",
+  "gt_json": "26/gt.json",
+  "gt_components": [
+   "VvCampusTransitRoutes",
+   "VvCampusMapPanel"
+  ],
+  "english_names": [
+   "Trains",
+   "CustomPanel"
+  ],
+  "note": ""
+ },
+ {
+  "id": 27,
+  "set": "UIReuse30",
+  "page": "27",
+  "design_sketch": "27/design.sketch",
+  "design_png": "27/design.png",
+  "gt_json": "27/gt.json",
+  "gt_components": [
+   "VvHobbyMultiSelectDialog",
+   "VvCommunityBottomTabs"
+  ],
+  "english_names": [
+   "HobbyMultiSelectDialog",
+   "TabContentView"
+  ],
+  "note": ""
+ },
+ {
+  "id": 28,
+  "set": "UIReuse30",
+  "page": "28",
+  "design_sketch": "28/design.sketch",
+  "design_png": "28/design.png",
+  "gt_json": "28/gt.json",
+  "gt_components": [
+   "VvWaterSearch",
+   "VvCartProductItem"
+  ],
+  "english_names": [
+   "SearchComponent",
+   "ProductItemView"
+  ],
+  "note": ""
+ },
+ {
+  "id": 29,
+  "set": "UIReuse30",
+  "page": "29",
+  "design_sketch": "29/design.sketch",
+  "design_png": "29/design.png",
+  "gt_json": "29/gt.json",
+  "gt_components": [
+   "VvMineSettingItem",
+   "VvCampusSwiperCard"
+  ],
+  "english_names": [
+   "MineItem",
+   "SwiperListItem"
+  ],
+  "note": ""
+ },
+ {
+  "id": 30,
+  "set": "UIReuse30",
+  "page": "30",
+  "design_sketch": "30/design.sketch",
+  "design_png": "30/design.png",
+  "gt_json": "30/gt.json",
+  "gt_components": [
+   "VvImageAdjustmentTabs"
+  ],
+  "english_names": [
+   "AdjustContentView"
+  ],
+  "note": ""
+ }
+]

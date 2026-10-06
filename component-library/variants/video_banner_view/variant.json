@@ -1,0 +1,63 @@
+{
+  "candidate_id": "video_banner_view",
+  "display_name": "BannerView",
+  "repository": "codelab-multi-video-application",
+  "group": "cards_content",
+  "category": "carousel_banner",
+  "grade": "B",
+  "original_source": "upstream_code/codelab-multi-video-application/features/home/src/main/ets/view/BannerView.ets",
+  "original_snapshot": "variants/video_banner_view/original/BannerView.ets",
+  "preview_status": "context_only",
+  "preview_files": [
+    "variants/video_banner_view/preview/BannerView.png"
+  ],
+  "dependency_flags": [
+    "global_state",
+    "routing"
+  ],
+  "relative_imports": [
+    "../constants/HomeConstants",
+    "../viewmodel/BannerViewModel",
+    "./CommonView"
+  ],
+  "resources": [
+    "app.color.swiper_indicator",
+    "app.float.banner_img_border_radius",
+    "app.float.banner_margin",
+    "app.float.banner_padding_sm",
+    "app.float.home_content_padding",
+    "app.float.immersive_banner_height_lg",
+    "app.float.immersive_banner_height_md",
+    "app.float.immersive_banner_height_sm",
+    "app.float.immersive_col_margin",
+    "app.float.immersive_col_padding_left_lg",
+    "app.float.immersive_col_padding_left_md",
+    "app.float.immersive_col_padding_left_sm",
+    "app.float.immersive_col_padding_top_lg",
+    "app.float.immersive_col_padding_top_md",
+    "app.float.immersive_col_padding_top_sm",
+    "app.float.immersive_text_1_font_lg",
+    "app.float.immersive_text_1_font_md",
+    "app.float.immersive_text_1_font_sm",
+    "app.float.immersive_text_1_line_lg",
+    "app.float.immersive_text_1_line_md",
+    "app.float.immersive_text_1_line_sm",
+    "app.float.immersive_text_2_font_lg",
+    "app.float.immersive_text_2_font_md",
+    "app.float.immersive_text_2_font_sm",
+    "app.float.immersive_text_2_line_lg",
+    "app.float.immersive_text_2_line_md",
+    "app.float.immersive_text_2_line_sm",
+    "app.float.indicator_bottom",
+    "app.float.new_banner_3_margin",
+    "app.float.side_bar_width",
+    "app.float.swiper_item_size",
+    "app.float.swiper_selected_item_width"
+  ],
+  "migration_status": "pending",
+  "adapted_source": null,
+  "adapter_source": null,
+  "api23_compile": "pending",
+  "visual_preservation": "original_snapshot_preserved",
+  "adaptation_note": "replace BannerViewModel and fixed resources with an item list and click event"
+}

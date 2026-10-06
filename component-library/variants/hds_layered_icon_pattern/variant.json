@@ -1,0 +1,28 @@
+{
+  "candidate_id": "hds_layered_icon_pattern",
+  "display_name": "GetHdsLayeredIcon pattern",
+  "repository": "harmony-ui-design-kit",
+  "group": "maps_special",
+  "category": "layered_icon_pipeline_pattern",
+  "grade": "C",
+  "original_source": "upstream_code/harmony-ui-design-kit/entry/src/main/ets/pages/GetHdsLayeredIcon.ets",
+  "original_snapshot": "variants/hds_layered_icon_pattern/original/GetHdsLayeredIcon.ets",
+  "preview_status": "ready",
+  "preview_files": [
+    "variants/hds_layered_icon_pattern/preview/layeredIconProcessedScreen.png"
+  ],
+  "dependency_flags": [
+    "system_kit",
+    "media_runtime"
+  ],
+  "relative_imports": [],
+  "resources": [
+    "app.media.drawable"
+  ],
+  "migration_status": "pending",
+  "adapted_source": null,
+  "adapter_source": null,
+  "api23_compile": "pending",
+  "visual_preservation": "original_snapshot_preserved",
+  "adaptation_note": "extract layered icon processing service"
+}

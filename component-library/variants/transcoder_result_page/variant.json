@@ -1,0 +1,34 @@
+{
+  "candidate_id": "transcoder_result_page",
+  "display_name": "TranscoderFinishPage",
+  "repository": "sample-av-transcoder",
+  "group": "dialogs_feedback",
+  "category": "success_result_page",
+  "grade": "C",
+  "original_source": "upstream_code/sample-av-transcoder/entry/src/main/ets/pages/TranscoderFinishPage.ets",
+  "original_snapshot": "variants/transcoder_result_page/original/TranscoderFinishPage.ets",
+  "preview_status": "context_only",
+  "preview_files": [
+    "variants/transcoder_result_page/preview/TranscoderFinishPage.png"
+  ],
+  "dependency_flags": [
+    "global_state",
+    "routing",
+    "system_kit"
+  ],
+  "relative_imports": [
+    "../utils/AVTranscoderManager"
+  ],
+  "resources": [
+    "app.string.button_back",
+    "app.string.convert_success",
+    "app.string.transcoder_result",
+    "sys.symbol.checkmark_circle"
+  ],
+  "migration_status": "pending",
+  "adapted_source": null,
+  "adapter_source": null,
+  "api23_compile": "pending",
+  "visual_preservation": "original_snapshot_preserved",
+  "adaptation_note": "use as a composition reference; extract success status card and result action area"
+}

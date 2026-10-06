@@ -1,0 +1,42 @@
+{
+  "candidate_id": "transcoder_progress_page",
+  "display_name": "VideoTranscoderPage",
+  "repository": "sample-av-transcoder",
+  "group": "data_status",
+  "category": "progress_workflow",
+  "grade": "C",
+  "original_source": "upstream_code/sample-av-transcoder/entry/src/main/ets/pages/VideoTranscoderPage.ets",
+  "original_snapshot": "variants/transcoder_progress_page/original/VideoTranscoderPage.ets",
+  "preview_status": "context_only",
+  "preview_files": [
+    "variants/transcoder_progress_page/preview/VideoTranscoderPage.png"
+  ],
+  "dependency_flags": [
+    "global_state",
+    "routing",
+    "system_kit",
+    "ability_context"
+  ],
+  "relative_imports": [
+    "../utils/AVTranscoderManager"
+  ],
+  "resources": [
+    "app.string.button_cancel",
+    "app.string.button_confirm",
+    "app.string.button_continue",
+    "app.string.button_finish",
+    "app.string.button_pause",
+    "app.string.current_process",
+    "app.string.high_speed_processing",
+    "app.string.showToastWarnPause",
+    "app.string.text_cancel",
+    "app.string.tip",
+    "app.string.transcoder_progress"
+  ],
+  "migration_status": "pending",
+  "adapted_source": null,
+  "adapter_source": null,
+  "api23_compile": "pending",
+  "visual_preservation": "original_snapshot_preserved",
+  "adaptation_note": "use as a composition reference; extract the ring progress and bottom action bar separately"
+}

@@ -1,0 +1,46 @@
+{
+  "candidate_id": "communication_conversation_item",
+  "display_name": "ConversationItem",
+  "repository": "codelab-multi-device-communication",
+  "group": "social_communication",
+  "category": "conversation_list_item",
+  "grade": "A",
+  "original_source": "upstream_code/codelab-multi-device-communication/features/home/src/main/ets/views/Conversation/ConversationItem.ets",
+  "original_snapshot": "variants/communication_conversation_item/original/ConversationItem.ets",
+  "preview_status": "context_only",
+  "preview_files": [
+    "variants/communication_conversation_item/preview/ConversationItem.png"
+  ],
+  "dependency_flags": [
+    "global_state"
+  ],
+  "relative_imports": [
+    "../../constants/HomeConstants"
+  ],
+  "resources": [
+    "app.float.avatar_image_size",
+    "app.float.conversation_list_time_padding",
+    "app.float.conversation_list_time_width",
+    "app.float.icon_margin_one",
+    "app.float.icon_margin_two",
+    "app.float.text_line_height_one",
+    "app.float.text_line_height_two"
+  ],
+  "migration_status": "api23_verified",
+  "adapted_source": "variants/communication_conversation_item/adapted/FourthVisualVariants.ets",
+  "adapter_source": "variants/communication_conversation_item/adapter/FourthVariantAdapters.ets",
+  "api23_compile": "passed",
+  "visual_preservation": "layout_tree_and_style_behavior_preserved",
+  "adaptation_note": "define a public conversation item model and selection event",
+  "adapted_component": "VvConversationItem",
+  "adapter_component": "HcConversationRowAdapter",
+  "compile_log": "validation/remove_no_preview_compile.log",
+  "dependency_decoupling": "移除断点全局状态；头像、联系人、消息、时间和点击事件外部注入。",
+  "resource_strategy": "原截图和源码资源引用保留在变体包；运行期图片/文案使用 ResourceStr 参数注入，避免依赖原 App 的资源命名空间。",
+  "verification": {
+    "api": 23,
+    "assemble_hap": "passed",
+    "preview_build": "passed",
+    "preview_screenshot": "existing"
+  }
+}

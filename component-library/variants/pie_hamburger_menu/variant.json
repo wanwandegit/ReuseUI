@@ -1,0 +1,44 @@
+{
+  "candidate_id": "pie_hamburger_menu",
+  "display_name": "PieHamburgerMenu",
+  "repository": "pie-design",
+  "group": "navigation",
+  "category": "collapsible_menu",
+  "grade": "B",
+  "original_source": "upstream_code/pie-design/libPieDesign/src/main/ets/components/menu/PieHamburgerMenu.ets",
+  "original_snapshot": "variants/pie_hamburger_menu/original/PieHamburgerMenu.ets",
+  "preview_status": "ready",
+  "preview_files": [
+    "variants/pie_hamburger_menu/preview/PieHamburgerMenu-1.png"
+  ],
+  "dependency_flags": [
+    "global_state",
+    "media_runtime"
+  ],
+  "relative_imports": [
+    "../../controller/PieMenuCcontroller",
+    "../../types/PieMenuNode",
+    "../../types/PieColor"
+  ],
+  "resources": [
+    "sys.media.ohos_ic_public_arrow_right",
+    "sys.media.ohos_ic_public_more"
+  ],
+  "migration_status": "api23_verified",
+  "adapted_source": "variants/pie_hamburger_menu/adapted/SixthVisualVariants.ets",
+  "adapter_source": "variants/pie_hamburger_menu/adapter/SixthVariantAdapters.ets",
+  "api23_compile": "passed",
+  "visual_preservation": "layout_tree_and_style_behavior_preserved",
+  "adaptation_note": "isolate menu node and controller dependencies",
+  "adapted_component": "VvPieHamburgerMenu",
+  "adapter_component": "HcMenuVariantAdapter",
+  "compile_log": "validation/remove_no_preview_compile.log",
+  "dependency_decoupling": "无业务单例依赖，保留原组件结构并将复用数据规范为参数。",
+  "resource_strategy": "原截图和源码资源引用保留在变体包；运行期图片/文案使用 ResourceStr 参数注入，避免依赖原 App 的资源命名空间。",
+  "verification": {
+    "api": 23,
+    "assemble_hap": "passed",
+    "preview_build": "passed",
+    "preview_screenshot": "existing"
+  }
+}

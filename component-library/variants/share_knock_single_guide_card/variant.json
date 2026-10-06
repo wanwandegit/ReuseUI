@@ -1,0 +1,33 @@
+{
+  "candidate_id": "share_knock_single_guide_card",
+  "display_name": "KnockShareSingleGuideCard",
+  "repository": "harmony-share-kit",
+  "group": "cards_content",
+  "category": "guide_card",
+  "grade": "B",
+  "original_source": "upstream_code/harmony-share-kit/entry/src/main/ets/components/modules/KnockShareGuideCard.ets",
+  "original_snapshot": "variants/share_knock_single_guide_card/original/KnockShareGuideCard.ets",
+  "preview_status": "context_only",
+  "preview_files": [
+    "variants/share_knock_single_guide_card/preview/guide_card_context.png"
+  ],
+  "dependency_flags": [
+    "global_state",
+    "system_kit"
+  ],
+  "relative_imports": [
+    "../../utils/Logger"
+  ],
+  "resources": [
+    "sys.color.font_primary",
+    "sys.color.icon_primary",
+    "sys.color.ohos_id_color_text_secondary",
+    "sys.float.Body_M"
+  ],
+  "migration_status": "pending",
+  "adapted_source": null,
+  "adapter_source": null,
+  "api23_compile": "pending",
+  "visual_preservation": "original_snapshot_preserved",
+  "adaptation_note": "replace CardRes and frame animation dependencies"
+}

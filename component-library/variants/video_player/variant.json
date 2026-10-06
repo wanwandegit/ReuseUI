@@ -1,0 +1,44 @@
+{
+  "candidate_id": "video_player",
+  "display_name": "VideoPlayer",
+  "repository": "codelab-multi-video-application",
+  "group": "media_image",
+  "category": "video_player",
+  "grade": "C",
+  "original_source": "upstream_code/codelab-multi-video-application/features/videoDetail/src/main/ets/view/VideoPlayer.ets",
+  "original_snapshot": "variants/video_player/original/VideoPlayer.ets",
+  "preview_status": "missing",
+  "preview_files": [],
+  "dependency_flags": [
+    "global_state",
+    "routing",
+    "system_kit",
+    "media_runtime"
+  ],
+  "relative_imports": [
+    "../constants/DetailConstants"
+  ],
+  "resources": [
+    "app.float.back_position_y",
+    "app.float.button_text_font",
+    "app.float.button_text_margin",
+    "app.float.icon_margin",
+    "app.float.icon_size",
+    "app.float.time_font",
+    "app.float.time_text_line",
+    "app.float.time_text_width",
+    "app.media.ic_public_back",
+    "app.media.ic_public_enlarge",
+    "app.media.ic_public_fullscreen",
+    "app.media.ic_public_pause",
+    "app.media.ic_public_play",
+    "app.media.ic_public_play_next",
+    "app.media.ic_public_view_list_white"
+  ],
+  "migration_status": "pending",
+  "adapted_source": null,
+  "adapter_source": null,
+  "api23_compile": "pending",
+  "visual_preservation": "original_snapshot_preserved",
+  "adaptation_note": "separate AVPlayer, window and navigation services from the player control UI"
+}

@@ -1,0 +1,63 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rag-system-arkui"
+version = "0.1.0"
+description = "RAG System for ArkUI Documentation with Knowledge Graph"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [
+    {name = "KK", email = "kk@example.com"},
+]
+keywords = ["rag", "knowledge-graph", "arkui", "neo4j", "vector-database"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+dependencies = [
+    "neo4j>=5.0.0",
+    "python-dotenv>=1.0.0",
+    "pydantic>=2.0.0",
+    "pydantic-settings>=2.0.0",
+    "fastapi>=0.110.0",
+    "uvicorn[standard]>=0.27.0",
+    "sse-starlette>=2.0.0",
+    "chromadb>=0.4.0",
+    "sentence-transformers>=2.2.0",
+    "torch>=2.0.0",
+    "transformers>=4.30.0",
+    "Pillow>=10.0.0",
+    "pandas>=1.5.0",
+    "numpy>=1.24.0",
+    "markdown-it-py>=2.2.0",
+    "tqdm>=4.65.0",
+    "click>=8.0.0",
+]
+
+[project.optional-dependencies]
+dev = []
+
+[project.urls]
+Homepage = "https://github.com/yourusername/rag-system-arkui"
+Repository = "https://github.com/yourusername/rag-system-arkui.git"
+Documentation = "https://github.com/yourusername/rag-system-arkui#readme"
+"Bug Tracker" = "https://github.com/yourusername/rag-system-arkui/issues"
+
+[project.scripts]
+rag-system = "src.main:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]

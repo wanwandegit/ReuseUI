@@ -1,0 +1,49 @@
+{
+  "candidate_id": "linkage_course_item",
+  "display_name": "CourseItem",
+  "repository": "codelab-second-level-linkage",
+  "group": "commerce_transaction",
+  "category": "course_card",
+  "grade": "A",
+  "original_source": "upstream_code/codelab-second-level-linkage/entry/src/main/ets/view/CourseItem.ets",
+  "original_snapshot": "variants/linkage_course_item/original/CourseItem.ets",
+  "preview_status": "context_only",
+  "preview_files": [
+    "variants/linkage_course_item/preview/CourseItem.png"
+  ],
+  "dependency_flags": [],
+  "relative_imports": [
+    "../common/constants/Constants",
+    "../viewmodel/CourseModel"
+  ],
+  "resources": [
+    "app.color.base_font_color",
+    "app.color.price_color",
+    "app.color.start_window_background",
+    "app.float.course_item_height",
+    "app.float.course_item_padding",
+    "app.float.header_font_size",
+    "app.float.normal_border_radius",
+    "app.float.normal_font_size",
+    "app.float.title_line_height",
+    "app.string.free_price",
+    "app.string.hei_ti_medium"
+  ],
+  "migration_status": "api23_verified",
+  "adapted_source": "variants/linkage_course_item/adapted/InitialVisualVariants.ets",
+  "adapter_source": "variants/linkage_course_item/adapter/VariantAdapters.ets",
+  "api23_compile": "passed",
+  "visual_preservation": "layout_tree_and_style_behavior_preserved",
+  "adaptation_note": "replace CourseModel with a public course-card model and click callback",
+  "adapted_component": "VvLinkageCourseItem",
+  "adapter_component": "HcCourseCardAdapter",
+  "compile_log": "validation/remove_no_preview_compile.log",
+  "dependency_decoupling": "无业务单例依赖，保留原组件结构并将复用数据规范为参数。",
+  "resource_strategy": "原截图和源码资源引用保留在变体包；运行期图片/文案使用 ResourceStr 参数注入，避免依赖原 App 的资源命名空间。",
+  "verification": {
+    "api": 23,
+    "assemble_hap": "passed",
+    "preview_build": "passed",
+    "preview_screenshot": "existing"
+  }
+}

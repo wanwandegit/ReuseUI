@@ -1,0 +1,33 @@
+{
+  "candidate_id": "swiper_navigation",
+  "display_name": "NavigationView",
+  "repository": "codelab-swiper",
+  "group": "navigation",
+  "category": "media_navigation",
+  "grade": "A",
+  "original_source": "upstream_code/codelab-swiper/entry/src/main/ets/view/play/NavigationView.ets",
+  "original_snapshot": "variants/swiper_navigation/original/NavigationView.ets",
+  "preview_status": "context_only",
+  "preview_files": [
+    "variants/swiper_navigation/preview/NavigationView.png"
+  ],
+  "dependency_flags": [
+    "routing",
+    "system_kit",
+    "media_runtime"
+  ],
+  "relative_imports": [
+    "../../common/constants/CommonConstant"
+  ],
+  "resources": [
+    "app.color.start_window_background",
+    "app.media.ic_back",
+    "app.string.movie"
+  ],
+  "migration_status": "pending",
+  "adapted_source": null,
+  "adapter_source": null,
+  "api23_compile": "pending",
+  "visual_preservation": "original_snapshot_preserved",
+  "adaptation_note": "expose title and back callback; remove page-specific routing"
+}

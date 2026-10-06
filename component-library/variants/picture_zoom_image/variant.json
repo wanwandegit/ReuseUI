@@ -1,0 +1,45 @@
+{
+  "candidate_id": "picture_zoom_image",
+  "display_name": "ImageItemView",
+  "repository": "sample-picture-preview",
+  "group": "maps_special",
+  "category": "zoomable_image",
+  "grade": "B",
+  "original_source": "upstream_code/sample-picture-preview/entry/src/main/ets/view/ImageItemView.ets",
+  "original_snapshot": "variants/picture_zoom_image/original/ImageItemView.ets",
+  "preview_status": "context_only",
+  "preview_files": [
+    "variants/picture_zoom_image/preview/ImageItemView.png"
+  ],
+  "dependency_flags": [
+    "global_state",
+    "system_kit",
+    "ability_context",
+    "media_runtime",
+    "canvas_gesture"
+  ],
+  "relative_imports": [
+    "../utils/CommonUtils",
+    "../model/CommonModel"
+  ],
+  "resources": [
+    "app.media.ic_image1"
+  ],
+  "migration_status": "api23_verified",
+  "adapted_source": "variants/picture_zoom_image/adapted/SixthVisualVariants.ets",
+  "adapter_source": "variants/picture_zoom_image/adapter/SixthVariantAdapters.ets",
+  "api23_compile": "passed",
+  "visual_preservation": "layout_tree_and_style_behavior_preserved",
+  "adaptation_note": "separate image metadata and window services; retain gesture and transformation behavior",
+  "adapted_component": "VvZoomableImage",
+  "adapter_component": "HcImageViewerVariantAdapter",
+  "compile_log": "validation/remove_no_preview_compile.log",
+  "dependency_decoupling": "无业务单例依赖，保留原组件结构并将复用数据规范为参数。",
+  "resource_strategy": "原截图和源码资源引用保留在变体包；运行期图片/文案使用 ResourceStr 参数注入，避免依赖原 App 的资源命名空间。",
+  "verification": {
+    "api": 23,
+    "assemble_hap": "passed",
+    "preview_build": "passed",
+    "preview_screenshot": "existing"
+  }
+}

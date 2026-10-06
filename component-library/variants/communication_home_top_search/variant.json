@@ -1,0 +1,47 @@
+{
+  "candidate_id": "communication_home_top_search",
+  "display_name": "HomeTopSearch",
+  "repository": "codelab-multi-device-communication",
+  "group": "navigation",
+  "category": "top_bar",
+  "grade": "A",
+  "original_source": "upstream_code/codelab-multi-device-communication/features/home/src/main/ets/views/common/HomeTopSearch.ets",
+  "original_snapshot": "variants/communication_home_top_search/original/HomeTopSearch.ets",
+  "preview_status": "context_only",
+  "preview_files": [
+    "variants/communication_home_top_search/preview/HomeTopSearch.png"
+  ],
+  "dependency_flags": [
+    "global_state",
+    "system_kit",
+    "media_runtime"
+  ],
+  "relative_imports": [
+    "../../constants/HomeConstants"
+  ],
+  "resources": [
+    "app.color.text_input_default_background_color",
+    "app.color.text_input_default_care_color",
+    "app.color.text_input_default_color",
+    "app.float.add_icon_left",
+    "app.float.device_padding_top",
+    "app.float.icon_margin_two",
+    "app.float.phone_icon_left",
+    "app.float.phone_icon_right",
+    "app.float.small_icon_height",
+    "app.float.small_icon_width",
+    "app.float.text_input_default_font",
+    "app.float.text_input_height",
+    "app.float.text_input_left",
+    "app.float.text_input_right",
+    "app.float.zero",
+    "app.media.ic_public_add_norm",
+    "app.media.ic_public_search"
+  ],
+  "migration_status": "pending",
+  "adapted_source": null,
+  "adapter_source": null,
+  "api23_compile": "pending",
+  "visual_preservation": "original_snapshot_preserved",
+  "adaptation_note": "replace device checks and route behavior with injected callbacks"
+}

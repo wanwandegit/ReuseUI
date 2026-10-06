@@ -1,0 +1,145 @@
+services:
+
+  # ── Neo4j graph database ──────────────────────────────────────────────────────
+  neo4j:
+    image: neo4j:5
+    container_name: arkui_neo4j
+    ports:
+      - "7474:7474"   # Neo4j Browser
+      - "7687:7687"   # Bolt protocol
+    environment:
+      NEO4J_AUTH: neo4j/neo4j123
+      NEO4J_PLUGINS: '["apoc"]'
+      NEO4J_dbms_memory_heap_initial__size: 512m
+      NEO4J_dbms_memory_heap_max__size: 2g
+    volumes:
+      - ./data/neo4j:/data          # bind mount to a local directory, easy to back up and reuse
+      - ./data/neo4j_logs:/logs
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://localhost:7474"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 40s
+    restart: unless-stopped
+
+  # ── Step 1: parse the Markdown documents, produce structure_csv/ ──────────────
+  # Run: docker compose run --rm build-graph
+  # Output goes to the local ./data/csv/ (bind mount); Neo4j need not be up yet
+  build-graph:
+    build:
+      context: ./RAG_System
+      target: pipeline
+    container_name: arkui_build_graph
+    profiles: ["build"]           # not started by a plain `docker compose up`
+    env_file: .env
+    volumes:
+      # build_layered_graph.py writes to /app/data_pipeline/graph_data/arkui/
+      # mounted to the local ./data/csv, which the import/embed steps read via CSV_DIR
+      - ./data/csv:/app/data_pipeline/graph_data/arkui
+    command: python data_pipeline/build_layered_graph.py
+    restart: "no"
+
+  # ── Step 2: import structure_csv into Neo4j ───────────────────────────────────
+  # Run: docker compose run --rm neo4j-import
+  # Requires: Neo4j healthy + Step 1 finished (./data/csv/structure_csv exists)
+  neo4j-import:
+    build:
+      context: ./RAG_System
+      target: pipeline
+    container_name: arkui_neo4j_import
+    profiles: ["import"]          # not started by a plain `docker compose up`
+    env_file: .env
+    environment:
+      NEO4J_URI: bolt://neo4j:7687
+      CSV_DIR: /data/csv/structure_csv
+    volumes:
+      - ./data/csv:/data/csv      # read the generated CSV
+    depends_on:
+      neo4j:
+        condition: service_healthy
+    command: python data_pipeline/neo4j_import.py
+    restart: "no"
+
+  # ── Step 3: embed and write into ChromaDB ─────────────────────────────────────
+  # Run: docker compose run --rm embed
+  # Requires: Step 1 finished (does not need Neo4j)
+  # Model cache lives in the local ./data/hf_cache and is reused after the first
+  # download (about 1.3GB, no repeat download)
+  embed:
+    build:
+      context: ./RAG_System
+      target: pipeline
+    container_name: arkui_embed
+    profiles: ["embed"]           # not started by a plain `docker compose up`
+    env_file: .env
+    environment:
+      HF_ENDPOINT: https://hf-mirror.com
+      CSV_DIR: /data/csv/structure_csv
+      VECTOR_DB_PATH: /data/vector_db
+      HF_HOME: /data/hf_cache
+    volumes:
+      - ./data/csv:/data/csv              # read the generated CSV
+      - ./data/vector_db:/data/vector_db  # ChromaDB writes locally; re-runs ingest incrementally
+      - ./data/hf_cache:/data/hf_cache    # model cache writes locally; re-runs skip the download
+    command: python data_pipeline/embedding_ingest.py
+    restart: "no"
+
+  # ── Step 3b: write image visual features into ChromaDB ────────────────────────
+  # Run: docker compose run --rm figure-embed
+  # Requires: Step 1 finished (does not need Neo4j)
+  # CLIP model cache lives in the local ./data/hf_cache and is reused after the first
+  # download (about 400MB)
+  figure-embed:
+    build:
+      context: ./RAG_System
+      target: pipeline
+    container_name: arkui_figure_embed
+    profiles: ["embed"]           # not started by a plain `docker compose up`
+    env_file: .env
+    environment:
+      HF_ENDPOINT: https://hf-mirror.com
+      CSV_DIR: /data/csv/structure_csv
+      VECTOR_DB_PATH: /data/vector_db
+      HF_HOME: /data/hf_cache
+      FIGURE_MODEL: openai/clip-vit-base-patch32
+    volumes:
+      - ./data/csv:/data/csv
+      - ./data/vector_db:/data/vector_db
+      - ./data/hf_cache:/data/hf_cache
+      - ./RAG_System/data_pipeline/docs:/app/data_pipeline/docs  # read the original figure files
+    command: python data_pipeline/figure_embed.py
+    restart: "no"
+
+  # ── RAG online API service ────────────────────────────────────────────────────
+  # Run: docker compose up app (or just docker compose up)
+  # Requires: Neo4j healthy + Steps 2/3 finished
+  # Port: 8088 (REST API), Swagger UI at http://localhost:8088/docs
+  app:
+    build:
+      context: ./RAG_System
+      target: app
+    container_name: arkui_app
+    ports:
+      - "8088:8088"
+    env_file: .env
+    environment:
+      HF_ENDPOINT: https://hf-mirror.com
+      NEO4J_URI: bolt://neo4j:7687
+      VECTOR_DB_PATH: /data/vector_db
+      HF_HOME: /data/hf_cache
+      API_HOST: 0.0.0.0
+      API_PORT: 8088
+    volumes:
+      - ./data/vector_db:/data/vector_db  # shares the bind mount with embed
+      - ./data/hf_cache:/data/hf_cache    # shares the model cache with embed
+    depends_on:
+      neo4j:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "curl -f http://localhost:8088/health || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 120s
+    restart: unless-stopped

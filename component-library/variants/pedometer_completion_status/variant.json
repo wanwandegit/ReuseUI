@@ -1,0 +1,60 @@
+{
+  "candidate_id": "pedometer_completion_status",
+  "display_name": "CompletionStatus",
+  "repository": "codelab-pedometer",
+  "group": "data_status",
+  "category": "circular_progress_header",
+  "grade": "B",
+  "original_source": "upstream_code/codelab-pedometer/entry/src/main/ets/view/CompletionStatus.ets",
+  "original_snapshot": "variants/pedometer_completion_status/original/CompletionStatus.ets",
+  "preview_status": "context_only",
+  "preview_files": [
+    "variants/pedometer_completion_status/preview/CompletionStatus.png"
+  ],
+  "dependency_flags": [
+    "global_state",
+    "media_runtime"
+  ],
+  "relative_imports": [
+    "../common/constants/CommonConstants",
+    "../view/InputDialog",
+    "../common/utils/Logger",
+    "../common/utils/StepsUtil"
+  ],
+  "resources": [
+    "app.color.button_font",
+    "app.float.percent_margin_top",
+    "app.float.percent_text_font",
+    "app.float.percent_text_radius",
+    "app.float.progress_margin_top",
+    "app.float.progress_text_font",
+    "app.float.progress_text_radius",
+    "app.float.progress_width",
+    "app.float.target_button_font",
+    "app.float.target_button_height",
+    "app.float.target_button_radius",
+    "app.float.target_button_width",
+    "app.float.target_margin_bottom",
+    "app.float.target_margin_top",
+    "app.float.value_margin_top",
+    "app.media.ic_orange",
+    "app.string.set_target"
+  ],
+  "migration_status": "api23_verified",
+  "adapted_source": "variants/pedometer_completion_status/adapted/FifthVisualVariants.ets",
+  "adapter_source": null,
+  "api23_compile": "passed",
+  "visual_preservation": "layout_tree_and_style_behavior_preserved",
+  "adaptation_note": "replace consumed goal and dialog service with public goal/progress parameters",
+  "adapted_component": "VvPedometerCompletion",
+  "adapter_component": null,
+  "compile_log": "validation/remove_no_preview_compile.log",
+  "dependency_decoupling": "无业务单例依赖，保留原组件结构并将复用数据规范为参数。",
+  "resource_strategy": "原截图和源码资源引用保留在变体包；运行期图片/文案使用 ResourceStr 参数注入，避免依赖原 App 的资源命名空间。",
+  "verification": {
+    "api": 23,
+    "assemble_hap": "passed",
+    "preview_build": "passed",
+    "preview_screenshot": "existing"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "candidate_id": "video_icon_view",
+  "display_name": "IconView",
+  "repository": "codelab-multi-video-application",
+  "group": "navigation",
+  "category": "category_shortcuts",
+  "grade": "A",
+  "original_source": "upstream_code/codelab-multi-video-application/features/home/src/main/ets/view/IconView.ets",
+  "original_snapshot": "variants/video_icon_view/original/IconView.ets",
+  "preview_status": "context_only",
+  "preview_files": [
+    "variants/video_icon_view/preview/IconView.png"
+  ],
+  "dependency_flags": [
+    "global_state",
+    "system_kit"
+  ],
+  "relative_imports": [
+    "../constants/HomeConstants",
+    "../viewmodel/IconViewModel",
+    "./CommonView"
+  ],
+  "resources": [
+    "app.float.home_content_padding_lg",
+    "app.float.home_content_padding_md",
+    "app.float.home_content_padding_sm",
+    "app.float.icon_img_bottom_margin",
+    "app.float.icon_img_radius",
+    "app.float.icon_img_size",
+    "app.float.icon_list_column_margin_lg",
+    "app.float.icon_list_font_height",
+    "app.float.icon_list_font_size",
+    "app.float.icon_list_height"
+  ],
+  "migration_status": "api23_verified",
+  "adapted_source": "variants/video_icon_view/adapted/FifthVisualVariants.ets",
+  "adapter_source": null,
+  "api23_compile": "passed",
+  "visual_preservation": "layout_tree_and_style_behavior_preserved",
+  "adaptation_note": "replace IconViewModel with generic icon-label items and selection callback",
+  "adapted_component": "VvVideoShortcutStrip",
+  "adapter_component": null,
+  "compile_log": "validation/remove_no_preview_compile.log",
+  "dependency_decoupling": "无业务单例依赖，保留原组件结构并将复用数据规范为参数。",
+  "resource_strategy": "原截图和源码资源引用保留在变体包；运行期图片/文案使用 ResourceStr 参数注入，避免依赖原 App 的资源命名空间。",
+  "verification": {
+    "api": 23,
+    "assemble_hap": "passed",
+    "preview_build": "passed",
+    "preview_screenshot": "existing"
+  }
+}

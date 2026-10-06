@@ -1,0 +1,13 @@
+{
+ "set": "UIReuse30",
+ "page": 29,
+ "components": [
+  "VvMineSettingItem",
+  "VvCampusSwiperCard"
+ ],
+ "english_names": [
+  "MineItem",
+  "SwiperListItem"
+ ],
+ "note": ""
+}

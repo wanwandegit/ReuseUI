@@ -1,0 +1,40 @@
+{
+  "candidate_id": "pie_icon_button",
+  "display_name": "PieIconButton",
+  "repository": "pie-design",
+  "group": "basic_controls",
+  "category": "icon_button",
+  "grade": "A",
+  "original_source": "upstream_code/pie-design/libPieDesign/src/main/ets/components/common/PieButton.ets",
+  "original_snapshot": "variants/pie_icon_button/original/PieButton.ets",
+  "preview_status": "ready",
+  "preview_files": [
+    "variants/pie_icon_button/preview/PieIconButton-1.png"
+  ],
+  "dependency_flags": [
+    "global_state"
+  ],
+  "relative_imports": [
+    "../../constants/PieFontStyle",
+    "../../constants/PieRadius",
+    "../../types/PieColor"
+  ],
+  "resources": [],
+  "migration_status": "api23_verified",
+  "adapted_source": "variants/pie_icon_button/adapted/InitialVisualVariants.ets",
+  "adapter_source": "variants/pie_icon_button/adapter/VariantAdapters.ets",
+  "api23_compile": "passed",
+  "visual_preservation": "layout_tree_and_style_behavior_preserved",
+  "adaptation_note": "normalize resource and event types",
+  "adapted_component": "VvPieIconButton",
+  "adapter_component": "HcPieIconButtonAdapter",
+  "compile_log": "validation/remove_no_preview_compile.log",
+  "dependency_decoupling": "将 @StorageProp 主题状态替换为颜色、尺寸与点击回调参数；保留横向/纵向布局。",
+  "resource_strategy": "原截图和源码资源引用保留在变体包；运行期图片/文案使用 ResourceStr 参数注入，避免依赖原 App 的资源命名空间。",
+  "verification": {
+    "api": 23,
+    "assemble_hap": "passed",
+    "preview_build": "passed",
+    "preview_screenshot": "existing"
+  }
+}

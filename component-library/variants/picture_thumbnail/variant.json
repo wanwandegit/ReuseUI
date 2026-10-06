@@ -1,0 +1,34 @@
+{
+  "candidate_id": "picture_thumbnail",
+  "display_name": "ThumbnailView",
+  "repository": "sample-picture-preview",
+  "group": "media_image",
+  "category": "image_thumbnail",
+  "grade": "A",
+  "original_source": "upstream_code/sample-picture-preview/entry/src/main/ets/view/ThumbnailView.ets",
+  "original_snapshot": "variants/picture_thumbnail/original/ThumbnailView.ets",
+  "preview_status": "context_only",
+  "preview_files": [
+    "variants/picture_thumbnail/preview/ThumbnailView.png"
+  ],
+  "dependency_flags": [],
+  "relative_imports": [],
+  "resources": [],
+  "migration_status": "api23_verified",
+  "adapted_source": "variants/picture_thumbnail/adapted/InitialVisualVariants.ets",
+  "adapter_source": null,
+  "api23_compile": "passed",
+  "visual_preservation": "layout_tree_and_style_behavior_preserved",
+  "adaptation_note": "add size, fit, radius, selected state and click parameters",
+  "adapted_component": "VvPictureThumbnail",
+  "adapter_component": null,
+  "compile_log": "validation/remove_no_preview_compile.log",
+  "dependency_decoupling": "无业务单例依赖，保留原组件结构并将复用数据规范为参数。",
+  "resource_strategy": "原截图和源码资源引用保留在变体包；运行期图片/文案使用 ResourceStr 参数注入，避免依赖原 App 的资源命名空间。",
+  "verification": {
+    "api": 23,
+    "assemble_hap": "passed",
+    "preview_build": "passed",
+    "preview_screenshot": "existing"
+  }
+}

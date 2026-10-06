@@ -1,0 +1,65 @@
+{
+  "candidate_id": "health_task_editor",
+  "display_name": "EditTaskComponent",
+  "repository": "codelab-healthy-life",
+  "group": "health_schedule",
+  "category": "health_task_editor",
+  "grade": "B",
+  "original_source": "upstream_code/codelab-healthy-life/features/healthylife/src/main/ets/views/task/EditTaskComponent.ets",
+  "original_snapshot": "variants/health_task_editor/original/EditTaskComponent.ets",
+  "preview_status": "context_only",
+  "preview_files": [
+    "variants/health_task_editor/preview/EditTaskComponent.png"
+  ],
+  "dependency_flags": [
+    "database",
+    "global_state",
+    "routing",
+    "system_kit"
+  ],
+  "relative_imports": [
+    "../../viewmodel/HomeStore",
+    "../dialog/TargetSettingDialog",
+    "../../viewmodel/dialog/TargetSettingDialogParams"
+  ],
+  "resources": [
+    "app.float.default_12",
+    "app.float.default_16",
+    "app.float.default_18",
+    "app.float.default_20",
+    "app.float.default_28",
+    "app.float.default_36",
+    "app.float.default_40",
+    "app.float.default_56",
+    "app.float.default_6",
+    "app.float.default_8",
+    "app.string.complete",
+    "app.string.edit_task",
+    "app.string.target_setting",
+    "app.string.unit_pre_day",
+    "sys.color.background_primary",
+    "sys.color.background_secondary",
+    "sys.color.button_background_color_transparent",
+    "sys.color.font_primary",
+    "sys.color.font_tertiary",
+    "sys.color.icon_secondary",
+    "sys.symbol.chevron_right"
+  ],
+  "migration_status": "api23_verified",
+  "adapted_source": "variants/health_task_editor/adapted/FinalVisualVariants.ets",
+  "adapter_source": "variants/health_task_editor/adapter/FinalVariantAdapters.ets",
+  "api23_compile": "passed",
+  "visual_preservation": "layout_tree_and_style_behavior_preserved",
+  "adaptation_note": "decouple persistence and routing; expose task draft and save callback",
+  "adapted_component": "VvHealthTaskEditor",
+  "adapter_component": "HcHealthTaskVariantAdapter",
+  "compile_log": "validation/remove_no_preview_compile.log",
+  "dependency_decoupling": "无业务单例依赖，保留原组件结构并将复用数据规范为参数。",
+  "resource_strategy": "原截图和源码资源引用保留在变体包；运行期图片/文案使用 ResourceStr 参数注入，避免依赖原 App 的资源命名空间。",
+  "verification": {
+    "api": 23,
+    "assemble_hap": "passed",
+    "preview_build": "passed",
+    "preview_screenshot": "existing"
+  }
+}

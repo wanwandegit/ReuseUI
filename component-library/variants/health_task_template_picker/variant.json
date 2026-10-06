@@ -1,0 +1,53 @@
+{
+  "candidate_id": "health_task_template_picker",
+  "display_name": "AddTaskComponent",
+  "repository": "codelab-healthy-life",
+  "group": "health_schedule",
+  "category": "task_template_picker",
+  "grade": "A",
+  "original_source": "upstream_code/codelab-healthy-life/features/healthylife/src/main/ets/views/task/AddTaskComponent.ets",
+  "original_snapshot": "variants/health_task_template_picker/original/AddTaskComponent.ets",
+  "preview_status": "context_only",
+  "preview_files": [
+    "variants/health_task_template_picker/preview/AddTaskComponent.png"
+  ],
+  "dependency_flags": [
+    "database",
+    "global_state",
+    "routing"
+  ],
+  "relative_imports": [],
+  "resources": [
+    "app.float.default_12",
+    "app.float.default_16",
+    "app.float.default_18",
+    "app.float.default_24",
+    "app.float.default_28",
+    "app.float.default_40",
+    "app.float.default_6",
+    "app.float.default_8",
+    "app.string.add_task",
+    "app.string.task_opened",
+    "sys.color.background_primary",
+    "sys.color.background_secondary",
+    "sys.color.icon_secondary",
+    "sys.symbol.chevron_right"
+  ],
+  "migration_status": "api23_verified",
+  "adapted_source": "variants/health_task_template_picker/adapted/SixthVisualVariants.ets",
+  "adapter_source": null,
+  "api23_compile": "passed",
+  "visual_preservation": "layout_tree_and_style_behavior_preserved",
+  "adaptation_note": "replace fixed task templates with a public option model and selection callback",
+  "adapted_component": "VvHealthTaskTemplatePicker",
+  "adapter_component": null,
+  "compile_log": "validation/remove_no_preview_compile.log",
+  "dependency_decoupling": "无业务单例依赖，保留原组件结构并将复用数据规范为参数。",
+  "resource_strategy": "原截图和源码资源引用保留在变体包；运行期图片/文案使用 ResourceStr 参数注入，避免依赖原 App 的资源命名空间。",
+  "verification": {
+    "api": 23,
+    "assemble_hap": "passed",
+    "preview_build": "passed",
+    "preview_screenshot": "existing"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "candidate_id": "scan_status_bar",
+  "display_name": "StatusBar",
+  "repository": "harmony-scan-kit",
+  "group": "navigation",
+  "category": "top_app_bar",
+  "grade": "A",
+  "original_source": "upstream_code/harmony-scan-kit/entry/src/main/ets/common/StatusBar.ets",
+  "original_snapshot": "variants/scan_status_bar/original/StatusBar.ets",
+  "preview_status": "context_only",
+  "preview_files": [
+    "variants/scan_status_bar/preview/status_and_title.png"
+  ],
+  "dependency_flags": [
+    "routing",
+    "service_singleton",
+    "system_kit"
+  ],
+  "relative_imports": [
+    "../pages/customScan/model/UIContextSelf",
+    "../pages/customScan/model/WindowService"
+  ],
+  "resources": [
+    "sys.color.black"
+  ],
+  "migration_status": "pending",
+  "adapted_source": null,
+  "adapter_source": null,
+  "api23_compile": "pending",
+  "visual_preservation": "original_snapshot_preserved",
+  "adaptation_note": "replace WindowService singleton with injected events"
+}

@@ -1,0 +1,51 @@
+{
+  "candidate_id": "scan_picker_dialog",
+  "display_name": "PickerDialog",
+  "repository": "harmony-scan-kit",
+  "group": "dialogs_feedback",
+  "category": "dialog",
+  "grade": "A",
+  "original_source": "upstream_code/harmony-scan-kit/entry/src/main/ets/pages/customScanV2/view/PickerDialog.ets",
+  "original_snapshot": "variants/scan_picker_dialog/original/PickerDialog.ets",
+  "preview_status": "context_only",
+  "preview_files": [
+    "variants/scan_picker_dialog/preview/picker_dialog_context.png"
+  ],
+  "dependency_flags": [
+    "system_kit"
+  ],
+  "relative_imports": [
+    "../../../common/Utils",
+    "../../customScan/constants/CommonConstants",
+    "../../customScan/model/UIContextSelf",
+    "../model/ConfigStorage",
+    "../model/WindowService"
+  ],
+  "resources": [
+    "app.string.Scan_diaLog_got_it",
+    "sys.color.ohos_id_blur_style_component_ultra_thick_color",
+    "sys.color.ohos_id_blur_style_component_ultra_thick_color_dark",
+    "sys.color.ohos_id_color_mask_thin",
+    "sys.color.ohos_id_color_text_primary",
+    "sys.color.ohos_id_color_text_primary_dark",
+    "sys.float.Body_L",
+    "sys.float.ohos_id_corner_radius_dialog"
+  ],
+  "migration_status": "api23_verified",
+  "adapted_source": "variants/scan_picker_dialog/adapted/FifthVisualVariants.ets",
+  "adapter_source": null,
+  "api23_compile": "passed",
+  "visual_preservation": "layout_tree_and_style_behavior_preserved",
+  "adaptation_note": "add confirm event, title and content slot",
+  "adapted_component": "VvScanPickerDialog",
+  "adapter_component": null,
+  "compile_log": "validation/remove_no_preview_compile.log",
+  "dependency_decoupling": "无业务单例依赖，保留原组件结构并将复用数据规范为参数。",
+  "resource_strategy": "原截图和源码资源引用保留在变体包；运行期图片/文案使用 ResourceStr 参数注入，避免依赖原 App 的资源命名空间。",
+  "verification": {
+    "api": 23,
+    "assemble_hap": "passed",
+    "preview_build": "passed",
+    "preview_screenshot": "existing"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "candidate_id": "scan_flash_light",
+  "display_name": "FlashLight",
+  "repository": "harmony-scan-kit",
+  "group": "forms_inputs",
+  "category": "icon_toggle",
+  "grade": "B",
+  "original_source": "upstream_code/harmony-scan-kit/entry/src/main/ets/pages/customScanV2/view/ScanBottom.ets",
+  "original_snapshot": "variants/scan_flash_light/original/ScanBottom.ets",
+  "preview_status": "missing",
+  "preview_files": [],
+  "dependency_flags": [
+    "system_kit"
+  ],
+  "relative_imports": [
+    "./IconPress",
+    "../model/ScanLayout",
+    "../../customScan/model/BreakpointType",
+    "../../customScan/constants/CommonConstants",
+    "../model/ScanService",
+    "../../customScan/constants/BreakpointConstants"
+  ],
+  "resources": [
+    "app.float.container_horizontal_padding_lg",
+    "app.float.container_horizontal_padding_md",
+    "app.float.container_horizontal_padding_sm",
+    "app.string.Scan_gallery",
+    "app.string.Scan_light_to_off",
+    "app.string.Scan_light_to_on",
+    "sys.color.font_on_primary",
+    "sys.color.icon_on_primary",
+    "sys.float.Body_S",
+    "sys.symbol.flashlight_off",
+    "sys.symbol.flashlight_on",
+    "sys.symbol.picture"
+  ],
+  "migration_status": "pending",
+  "adapted_source": null,
+  "adapter_source": null,
+  "api23_compile": "pending",
+  "visual_preservation": "original_snapshot_preserved",
+  "adaptation_note": "replace camera service with a boolean state and event"
+}

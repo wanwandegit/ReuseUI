@@ -1,0 +1,62 @@
+{
+  "candidate_id": "campus_map_panel",
+  "display_name": "CustomPanel",
+  "repository": "codelab-ox-horn-campus",
+  "group": "maps_special",
+  "category": "map_bottom_panel",
+  "grade": "B",
+  "original_source": "upstream_code/codelab-ox-horn-campus/entry/src/main/ets/view/MapComponent.ets",
+  "original_snapshot": "variants/campus_map_panel/original/MapComponent.ets",
+  "preview_status": "context_only",
+  "preview_files": [
+    "variants/campus_map_panel/preview/CustomPanel.png"
+  ],
+  "dependency_flags": [
+    "global_state",
+    "routing",
+    "media_runtime",
+    "canvas_gesture"
+  ],
+  "relative_imports": [
+    "../viewmodel/AddressItem",
+    "../viewmodel/PositionItem",
+    "../common/constants/CommonConstants",
+    "../common/utils/Logger",
+    "../controller/MapController",
+    "../viewmodel/MapModel",
+    "../viewmodel/MapModel"
+  ],
+  "resources": [
+    "app.color.custom_panel_background",
+    "app.float.map_text_size",
+    "app.float.navigation_column_gap",
+    "app.float.navigation_grid_padding",
+    "app.float.navigation_icon_down",
+    "app.float.navigation_icon_text",
+    "app.float.navigation_panel_icon_margin",
+    "app.float.navigation_panel_icon_size",
+    "app.float.navigation_panel_radius",
+    "app.float.navigation_row_gap",
+    "app.float.navigation_search_height",
+    "app.media.ic_nav_map",
+    "app.media.ic_panel_down",
+    "app.media.ic_panel_up"
+  ],
+  "migration_status": "api23_verified",
+  "adapted_source": "variants/campus_map_panel/adapted/FinalVisualVariants.ets",
+  "adapter_source": "variants/campus_map_panel/adapter/FinalVariantAdapters.ets",
+  "api23_compile": "passed",
+  "visual_preservation": "layout_tree_and_style_behavior_preserved",
+  "adaptation_note": "replace map coordinate links with panel state and generic position items",
+  "adapted_component": "VvCampusMapPanel",
+  "adapter_component": "HcCampusPanelAdapter",
+  "compile_log": "validation/remove_no_preview_compile.log",
+  "dependency_decoupling": "无业务单例依赖，保留原组件结构并将复用数据规范为参数。",
+  "resource_strategy": "原截图和源码资源引用保留在变体包；运行期图片/文案使用 ResourceStr 参数注入，避免依赖原 App 的资源命名空间。",
+  "verification": {
+    "api": 23,
+    "assemble_hap": "passed",
+    "preview_build": "passed",
+    "preview_screenshot": "existing"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "candidate_id": "swiper_play_view",
+  "display_name": "PlayView",
+  "repository": "codelab-swiper",
+  "group": "media_image",
+  "category": "short_video_player",
+  "grade": "C",
+  "original_source": "upstream_code/codelab-swiper/entry/src/main/ets/view/play/PlayView.ets",
+  "original_snapshot": "variants/swiper_play_view/original/PlayView.ets",
+  "preview_status": "context_only",
+  "preview_files": [
+    "variants/swiper_play_view/preview/PlayView.png"
+  ],
+  "dependency_flags": [],
+  "relative_imports": [
+    "../../viewmodel/VideoItem",
+    "../../common/constants/CommonConstant",
+    "../../common/constants/VideoConstants",
+    "./NavigationView",
+    "./CommentView",
+    "./DescriptionView"
+  ],
+  "resources": [],
+  "migration_status": "pending",
+  "adapted_source": null,
+  "adapter_source": null,
+  "api23_compile": "pending",
+  "visual_preservation": "original_snapshot_preserved",
+  "adaptation_note": "retain as a composition example and separate player, action rail and description"
+}

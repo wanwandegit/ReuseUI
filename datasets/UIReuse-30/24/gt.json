@@ -1,0 +1,13 @@
+{
+ "set": "UIReuse30",
+ "page": 24,
+ "components": [
+  "VvCommunityHotTitle",
+  "VvCommunityBottomTabs"
+ ],
+ "english_names": [
+  "HotTitleView",
+  "TabContentView"
+ ],
+ "note": ""
+}

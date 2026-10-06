@@ -1,0 +1,29 @@
+{
+  "candidate_id": "hds_icon_pattern",
+  "display_name": "GetHdsIcon pattern",
+  "repository": "harmony-ui-design-kit",
+  "group": "maps_special",
+  "category": "icon_pipeline_pattern",
+  "grade": "C",
+  "original_source": "upstream_code/harmony-ui-design-kit/entry/src/main/ets/pages/GetHdsIcon.ets",
+  "original_snapshot": "variants/hds_icon_pattern/original/GetHdsIcon.ets",
+  "preview_status": "ready",
+  "preview_files": [
+    "variants/hds_icon_pattern/preview/iconProcessedScreen.png"
+  ],
+  "dependency_flags": [
+    "system_kit",
+    "media_runtime"
+  ],
+  "relative_imports": [],
+  "resources": [
+    "app.media.drawable",
+    "app.media.normal_icon"
+  ],
+  "migration_status": "pending",
+  "adapted_source": null,
+  "adapter_source": null,
+  "api23_compile": "pending",
+  "visual_preservation": "original_snapshot_preserved",
+  "adaptation_note": "wrap icon retrieval as a reusable project service/component"
+}

@@ -1,0 +1,13 @@
+{
+ "set": "UIReuse30",
+ "page": 28,
+ "components": [
+  "VvWaterSearch",
+  "VvCartProductItem"
+ ],
+ "english_names": [
+  "SearchComponent",
+  "ProductItemView"
+ ],
+ "note": ""
+}

@@ -1,0 +1,51 @@
+{
+  "candidate_id": "video_content",
+  "display_name": "VideoContent",
+  "repository": "codelab-multi-video-application",
+  "group": "cards_content",
+  "category": "card_description",
+  "grade": "A",
+  "original_source": "upstream_code/codelab-multi-video-application/features/home/src/main/ets/view/CommonView.ets",
+  "original_snapshot": "variants/video_content/original/CommonView.ets",
+  "preview_status": "context_only",
+  "preview_files": [
+    "variants/video_content/preview/VideoCardPrimitives.png"
+  ],
+  "dependency_flags": [
+    "global_state",
+    "media_runtime"
+  ],
+  "relative_imports": [
+    "../constants/HomeConstants"
+  ],
+  "resources": [
+    "app.color.main_daily_rating_background",
+    "app.color.normal_font_color",
+    "app.float.banner_focus_radius",
+    "app.float.home_content_padding_lg",
+    "app.float.home_content_padding_md",
+    "app.float.home_content_padding_sm",
+    "app.float.sub_title_font",
+    "app.float.sub_title_row_height",
+    "app.float.video_content_font",
+    "app.float.video_content_line",
+    "app.float.video_content_margin",
+    "app.float.video_img_rating_font",
+    "app.float.video_img_rating_height",
+    "app.float.video_img_rating_margin",
+    "app.float.video_img_rating_radius",
+    "app.float.video_img_rating_width",
+    "app.float.video_img_size",
+    "app.float.video_img_size_lg",
+    "app.float.video_title_font",
+    "app.float.video_title_line",
+    "app.float.video_title_margin",
+    "app.media.new_video_play"
+  ],
+  "migration_status": "pending",
+  "adapted_source": null,
+  "adapter_source": null,
+  "api23_compile": "pending",
+  "visual_preservation": "original_snapshot_preserved",
+  "adaptation_note": "expose content, typography and maximum lines"
+}

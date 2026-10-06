@@ -1,0 +1,40 @@
+{
+  "candidate_id": "transcoder_confirm_dialog",
+  "display_name": "MyCustomDialog",
+  "repository": "sample-av-transcoder",
+  "group": "dialogs_feedback",
+  "category": "confirmation_dialog",
+  "grade": "A",
+  "original_source": "upstream_code/sample-av-transcoder/entry/src/main/ets/pages/VideoTranscoderPage.ets",
+  "original_snapshot": "variants/transcoder_confirm_dialog/original/VideoTranscoderPage.ets",
+  "preview_status": "missing",
+  "preview_files": [],
+  "dependency_flags": [
+    "global_state",
+    "routing",
+    "system_kit",
+    "ability_context"
+  ],
+  "relative_imports": [
+    "../utils/AVTranscoderManager"
+  ],
+  "resources": [
+    "app.string.button_cancel",
+    "app.string.button_confirm",
+    "app.string.button_continue",
+    "app.string.button_finish",
+    "app.string.button_pause",
+    "app.string.current_process",
+    "app.string.high_speed_processing",
+    "app.string.showToastWarnPause",
+    "app.string.text_cancel",
+    "app.string.tip",
+    "app.string.transcoder_progress"
+  ],
+  "migration_status": "pending",
+  "adapted_source": null,
+  "adapter_source": null,
+  "api23_compile": "pending",
+  "visual_preservation": "original_snapshot_preserved",
+  "adaptation_note": "rename and expose message, labels, confirm/cancel callbacks and dialog style"
+}

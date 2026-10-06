@@ -1,0 +1,37 @@
+{
+  "candidate_id": "community_to_rank",
+  "display_name": "ToRankView",
+  "repository": "codelab-multi-community-application",
+  "group": "navigation",
+  "category": "more_link",
+  "grade": "A",
+  "original_source": "upstream_code/codelab-multi-community-application/features/hot/src/main/ets/view/ToRankView.ets",
+  "original_snapshot": "variants/community_to_rank/original/ToRankView.ets",
+  "preview_status": "context_only",
+  "preview_files": [
+    "variants/community_to_rank/preview/ToRankView.png"
+  ],
+  "dependency_flags": [
+    "global_state",
+    "routing",
+    "media_runtime"
+  ],
+  "relative_imports": [
+    "../constants/CommonConstants"
+  ],
+  "resources": [
+    "app.color.read_total_rank_color",
+    "app.float.arrow_right_ml",
+    "app.float.arrow_right_width",
+    "app.float.read_total_rank_fs",
+    "app.float.read_total_rank_mt",
+    "app.media.ic_more",
+    "app.string.read_total_rank"
+  ],
+  "migration_status": "pending",
+  "adapted_source": null,
+  "adapter_source": null,
+  "api23_compile": "pending",
+  "visual_preservation": "original_snapshot_preserved",
+  "adaptation_note": "replace NavPathStack with an injected click callback"
+}

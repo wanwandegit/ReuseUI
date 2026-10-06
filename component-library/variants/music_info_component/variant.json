@@ -1,0 +1,42 @@
+{
+  "candidate_id": "music_info_component",
+  "display_name": "MusicInfoComponent",
+  "repository": "codelab-music-home",
+  "group": "media_image",
+  "category": "media_metadata",
+  "grade": "B",
+  "original_source": "upstream_code/codelab-music-home/features/musiclist/src/main/ets/components/MusicInfoComponent.ets",
+  "original_snapshot": "variants/music_info_component/original/MusicInfoComponent.ets",
+  "preview_status": "context_only",
+  "preview_files": [
+    "variants/music_info_component/preview/MusicInfoComponent.png"
+  ],
+  "dependency_flags": [
+    "global_state",
+    "media_runtime"
+  ],
+  "relative_imports": [
+    "../constants/PlayerConstants",
+    "./ControlAreaComponent"
+  ],
+  "resources": [
+    "app.color.play_text_color",
+    "app.color.shadow_color",
+    "app.float.cover_radius_label",
+    "app.float.font_fourteen",
+    "app.float.likes_image",
+    "app.float.lyric_margin_right_sm",
+    "app.float.music_info_margin_top",
+    "app.float.music_text_margin_top",
+    "app.float.shadow_radius",
+    "app.float.title_font_play",
+    "app.float.title_font_play_md",
+    "app.media.ic_public_likes"
+  ],
+  "migration_status": "pending",
+  "adapted_source": null,
+  "adapter_source": null,
+  "api23_compile": "pending",
+  "visual_preservation": "original_snapshot_preserved",
+  "adaptation_note": "replace SongItem and project resources with typed public parameters"
+}

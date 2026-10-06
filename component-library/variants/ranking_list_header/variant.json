@@ -1,0 +1,41 @@
+{
+  "candidate_id": "ranking_list_header",
+  "display_name": "ListHeaderComponent",
+  "repository": "codelab-ranking",
+  "group": "lists_collections",
+  "category": "table_header",
+  "grade": "A",
+  "original_source": "upstream_code/codelab-ranking/entry/src/main/ets/view/ListHeaderComponent.ets",
+  "original_snapshot": "variants/ranking_list_header/original/ListHeaderComponent.ets",
+  "preview_status": "context_only",
+  "preview_files": [
+    "variants/ranking_list_header/preview/ListHeaderComponent.png"
+  ],
+  "dependency_flags": [],
+  "relative_imports": [
+    "../common/constants/Constants"
+  ],
+  "resources": [
+    "app.color.font_description",
+    "app.string.page_number",
+    "app.string.page_type",
+    "app.string.page_vote"
+  ],
+  "migration_status": "api23_verified",
+  "adapted_source": "variants/ranking_list_header/adapted/InitialVisualVariants.ets",
+  "adapter_source": null,
+  "api23_compile": "passed",
+  "visual_preservation": "layout_tree_and_style_behavior_preserved",
+  "adaptation_note": "replace fixed resources and widths with a column definition array",
+  "adapted_component": "VvRankingHeader",
+  "adapter_component": null,
+  "compile_log": "validation/remove_no_preview_compile.log",
+  "dependency_decoupling": "无业务单例依赖，保留原组件结构并将复用数据规范为参数。",
+  "resource_strategy": "原截图和源码资源引用保留在变体包；运行期图片/文案使用 ResourceStr 参数注入，避免依赖原 App 的资源命名空间。",
+  "verification": {
+    "api": 23,
+    "assemble_hap": "passed",
+    "preview_build": "passed",
+    "preview_screenshot": "existing"
+  }
+}

@@ -1,0 +1,25 @@
+# ── Python caches ────────────────────────────────────────────────────────────
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+**/.pytest_cache/
+**/.mypy_cache/
+
+# ── Git ──────────────────────────────────────────────────────────────────────
+.git/
+.gitignore
+
+# ── Generated graph artifacts (rebuilt inside the container at runtime) ───────
+RAG_System/data_pipeline/know_graph/layered_graph/
+
+# ── Vector database (mounted as a volume) ────────────────────────────────────
+RAG_System/vector_db/
+
+# ── Secret files ─────────────────────────────────────────────────────────────
+.env
+RAG_System/.env
+
+# ── IDE / editors ────────────────────────────────────────────────────────────
+**/.vscode/
+**/.idea/

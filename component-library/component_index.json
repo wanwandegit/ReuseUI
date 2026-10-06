@@ -1,0 +1,1051 @@
+{
+  "schema_version": 1,
+  "summary": {
+    "candidate_total": 134,
+    "api23_verified": 87,
+    "excluded_after_union_review": 47,
+    "broad_categories": 13,
+    "with_adapter": 40,
+    "with_preview": 87
+  },
+  "categories": [
+    {
+      "name": "导航与菜单",
+      "count": 10,
+      "components": [
+        {
+          "candidate_id": "community_bottom_tabs",
+          "display_name": "TabContentView",
+          "arkts_component": "VvCommunityBottomTabs",
+          "adapter_component": null,
+          "repository": "codelab-multi-community-application",
+          "source": "variants/community_bottom_tabs/adapted/SixthVisualVariants.ets",
+          "preview_files": [
+            "variants/community_bottom_tabs/preview/TabContentView.png"
+          ]
+        },
+        {
+          "candidate_id": "community_hot_title",
+          "display_name": "HotTitleView",
+          "arkts_component": "VvCommunityHotTitle",
+          "adapter_component": null,
+          "repository": "codelab-multi-community-application",
+          "source": "variants/community_hot_title/adapted/FourthVisualVariants.ets",
+          "preview_files": [
+            "variants/community_hot_title/preview/HotTitleView.png"
+          ]
+        },
+        {
+          "candidate_id": "news_tab_bar",
+          "display_name": "TabBar",
+          "arkts_component": "VvNewsTabBar",
+          "adapter_component": "HcContentTabsAdapter",
+          "repository": "codelab-news-data",
+          "source": "variants/news_tab_bar/adapted/SecondVisualVariants.ets",
+          "preview_files": [
+            "variants/news_tab_bar/preview/TabBar.png"
+          ]
+        },
+        {
+          "candidate_id": "pie_breadcrumb",
+          "display_name": "PieBreadcrumb",
+          "arkts_component": "VvPieBreadcrumb",
+          "adapter_component": "HcBreadcrumbVariantAdapter",
+          "repository": "pie-design",
+          "source": "variants/pie_breadcrumb/adapted/FifthVisualVariants.ets",
+          "preview_files": [
+            "variants/pie_breadcrumb/preview/PieBreadcrumb-1.png"
+          ]
+        },
+        {
+          "candidate_id": "pie_hamburger_menu",
+          "display_name": "PieHamburgerMenu",
+          "arkts_component": "VvPieHamburgerMenu",
+          "adapter_component": "HcMenuVariantAdapter",
+          "repository": "pie-design",
+          "source": "variants/pie_hamburger_menu/adapted/SixthVisualVariants.ets",
+          "preview_files": [
+            "variants/pie_hamburger_menu/preview/PieHamburgerMenu-1.png"
+          ]
+        },
+        {
+          "candidate_id": "ranking_title",
+          "display_name": "TitleComponent",
+          "arkts_component": "VvRankingTitle",
+          "adapter_component": null,
+          "repository": "codelab-ranking",
+          "source": "variants/ranking_title/adapted/FourthVisualVariants.ets",
+          "preview_files": [
+            "variants/ranking_title/preview/TitleComponent.png"
+          ]
+        },
+        {
+          "candidate_id": "scan_title",
+          "display_name": "ScanTitle",
+          "arkts_component": "VvScanTitle",
+          "adapter_component": null,
+          "repository": "harmony-scan-kit",
+          "source": "variants/scan_title/adapted/SecondVisualVariants.ets",
+          "preview_files": [
+            "variants/scan_title/preview/status_and_title.png"
+          ]
+        },
+        {
+          "candidate_id": "swiper_top_bar",
+          "display_name": "TopBar",
+          "arkts_component": "VvSwiperTopBar",
+          "adapter_component": "HcContentTabsAdapter",
+          "repository": "codelab-swiper",
+          "source": "variants/swiper_top_bar/adapted/SecondVisualVariants.ets",
+          "preview_files": [
+            "variants/swiper_top_bar/preview/TopBar.png"
+          ]
+        },
+        {
+          "candidate_id": "video_icon_view",
+          "display_name": "IconView",
+          "arkts_component": "VvVideoShortcutStrip",
+          "adapter_component": null,
+          "repository": "codelab-multi-video-application",
+          "source": "variants/video_icon_view/adapted/FifthVisualVariants.ets",
+          "preview_files": [
+            "variants/video_icon_view/preview/IconView.png"
+          ]
+        },
+        {
+          "candidate_id": "water_classify",
+          "display_name": "ClassifyComponent",
+          "arkts_component": "VvWaterClassify",
+          "adapter_component": null,
+          "repository": "codelab-water-flow",
+          "source": "variants/water_classify/adapted/FourthVisualVariants.ets",
+          "preview_files": [
+            "variants/water_classify/preview/ClassifyComponent.png"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "基础控件与表单",
+      "count": 13,
+      "components": [
+        {
+          "candidate_id": "cart_product_item_stepper",
+          "display_name": "ProductItemView",
+          "arkts_component": "VvCartProductItem",
+          "adapter_component": "HcCartItemAdapter",
+          "repository": "codelab-shopping-cart-v2",
+          "source": "variants/cart_product_item_stepper/adapted/FourthVisualVariants.ets",
+          "preview_files": [
+            "variants/cart_product_item_stepper/preview/ProductItemView.png"
+          ]
+        },
+        {
+          "candidate_id": "dialog_birth_date_picker",
+          "display_name": "BirthDatePickerDialogPattern",
+          "arkts_component": "VvBirthDatePickerDialog",
+          "adapter_component": "HcChoiceDialogAdapter",
+          "repository": "codelab-multiple-dialog",
+          "source": "variants/dialog_birth_date_picker/adapted/SeventhVisualVariants.ets",
+          "preview_files": [
+            "variants/dialog_birth_date_picker/preview/BirthDatePickerDialogPattern.png"
+          ]
+        },
+        {
+          "candidate_id": "dialog_gender_choice",
+          "display_name": "GenderChoiceDialogPattern",
+          "arkts_component": "VvGenderChoiceDialog",
+          "adapter_component": "HcChoiceDialogAdapter",
+          "repository": "codelab-multiple-dialog",
+          "source": "variants/dialog_gender_choice/adapted/SeventhVisualVariants.ets",
+          "preview_files": [
+            "variants/dialog_gender_choice/preview/GenderChoiceDialogPattern.png"
+          ]
+        },
+        {
+          "candidate_id": "health_target_time_picker",
+          "display_name": "targetSettingDialogBuilder",
+          "arkts_component": "VvHealthTargetTimePicker",
+          "adapter_component": null,
+          "repository": "codelab-healthy-life",
+          "source": "variants/health_target_time_picker/adapted/SixthVisualVariants.ets",
+          "preview_files": [
+            "variants/health_target_time_picker/preview/TargetSettingDialog.png"
+          ]
+        },
+        {
+          "candidate_id": "health_task_template_picker",
+          "display_name": "AddTaskComponent",
+          "arkts_component": "VvHealthTaskTemplatePicker",
+          "adapter_component": null,
+          "repository": "codelab-healthy-life",
+          "source": "variants/health_task_template_picker/adapted/SixthVisualVariants.ets",
+          "preview_files": [
+            "variants/health_task_template_picker/preview/AddTaskComponent.png"
+          ]
+        },
+        {
+          "candidate_id": "image_bipolar_slider",
+          "display_name": "SliderComponent",
+          "arkts_component": "VvBipolarSlider",
+          "adapter_component": null,
+          "repository": "codelab-image-edit",
+          "source": "variants/image_bipolar_slider/adapted/FourthVisualVariants.ets",
+          "preview_files": [
+            "variants/image_bipolar_slider/preview/SliderComponent.png"
+          ]
+        },
+        {
+          "candidate_id": "login_form_panel",
+          "display_name": "LoginBottom",
+          "arkts_component": "VvLoginFormPanel",
+          "adapter_component": "HcLoginPanelVariantAdapter",
+          "repository": "codelab-login",
+          "source": "variants/login_form_panel/adapted/FifthVisualVariants.ets",
+          "preview_files": [
+            "variants/login_form_panel/preview/LoginBottom.png"
+          ]
+        },
+        {
+          "candidate_id": "login_mine_item",
+          "display_name": "Item",
+          "arkts_component": "VvMineSettingItem",
+          "adapter_component": "HcSettingsItemVariantAdapter",
+          "repository": "codelab-login",
+          "source": "variants/login_mine_item/adapted/SixthVisualVariants.ets",
+          "preview_files": [
+            "variants/login_mine_item/preview/Item.png"
+          ]
+        },
+        {
+          "candidate_id": "pedometer_input_dialog",
+          "display_name": "InputDialog",
+          "arkts_component": "VvStepGoalDialog",
+          "adapter_component": null,
+          "repository": "codelab-pedometer",
+          "source": "variants/pedometer_input_dialog/adapted/SixthVisualVariants.ets",
+          "preview_files": [
+            "variants/pedometer_input_dialog/preview/InputDialog.png"
+          ]
+        },
+        {
+          "candidate_id": "pie_icon_button",
+          "display_name": "PieIconButton",
+          "arkts_component": "VvPieIconButton",
+          "adapter_component": "HcPieIconButtonAdapter",
+          "repository": "pie-design",
+          "source": "variants/pie_icon_button/adapted/InitialVisualVariants.ets",
+          "preview_files": [
+            "variants/pie_icon_button/preview/PieIconButton-1.png"
+          ]
+        },
+        {
+          "candidate_id": "scan_custom_button",
+          "display_name": "CustomButton",
+          "arkts_component": "VvScanCapsuleButton",
+          "adapter_component": "HcScanButtonAdapter",
+          "repository": "harmony-scan-kit",
+          "source": "variants/scan_custom_button/adapted/InitialVisualVariants.ets",
+          "preview_files": [
+            "variants/scan_custom_button/preview/home_button_group.png"
+          ]
+        },
+        {
+          "candidate_id": "scan_custom_label",
+          "display_name": "CustomLabel",
+          "arkts_component": "VvScanLabel",
+          "adapter_component": null,
+          "repository": "harmony-scan-kit",
+          "source": "variants/scan_custom_label/adapted/InitialVisualVariants.ets",
+          "preview_files": [
+            "variants/scan_custom_label/preview/home_card.png"
+          ]
+        },
+        {
+          "candidate_id": "share_form_item",
+          "display_name": "FormItem",
+          "arkts_component": "VvShareFormItem",
+          "adapter_component": null,
+          "repository": "harmony-share-kit",
+          "source": "variants/share_form_item/adapted/InitialVisualVariants.ets",
+          "preview_files": [
+            "variants/share_form_item/preview/form_action_rows.png"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "卡片、列表与数据展示",
+      "count": 22,
+      "components": [
+        {
+          "candidate_id": "campus_build_list_item",
+          "display_name": "BuildListItem",
+          "arkts_component": "VvCampusBuildingInfo",
+          "adapter_component": null,
+          "repository": "codelab-ox-horn-campus",
+          "source": "variants/campus_build_list_item/adapted/FifthVisualVariants.ets",
+          "preview_files": [
+            "variants/campus_build_list_item/preview/BuildListItem.png"
+          ]
+        },
+        {
+          "candidate_id": "campus_swiper_list_item",
+          "display_name": "SwiperListItem",
+          "arkts_component": "VvCampusSwiperCard",
+          "adapter_component": null,
+          "repository": "codelab-ox-horn-campus",
+          "source": "variants/campus_swiper_list_item/adapted/FinalVisualVariants.ets",
+          "preview_files": [
+            "variants/campus_swiper_list_item/preview/SwiperListItem.png"
+          ]
+        },
+        {
+          "candidate_id": "campus_trains",
+          "display_name": "Trains",
+          "arkts_component": "VvCampusTransitRoutes",
+          "adapter_component": "HcCampusPanelAdapter",
+          "repository": "codelab-ox-horn-campus",
+          "source": "variants/campus_trains/adapted/FinalVisualVariants.ets",
+          "preview_files": [
+            "variants/campus_trains/preview/Trains.png"
+          ]
+        },
+        {
+          "candidate_id": "campus_zones",
+          "display_name": "Zones",
+          "arkts_component": "VvCampusZoneCarousel",
+          "adapter_component": "HcCampusPanelAdapter",
+          "repository": "codelab-ox-horn-campus",
+          "source": "variants/campus_zones/adapted/FinalVisualVariants.ets",
+          "preview_files": [
+            "variants/campus_zones/preview/Zones.png"
+          ]
+        },
+        {
+          "candidate_id": "communication_conversation_item",
+          "display_name": "ConversationItem",
+          "arkts_component": "VvConversationItem",
+          "adapter_component": "HcConversationRowAdapter",
+          "repository": "codelab-multi-device-communication",
+          "source": "variants/communication_conversation_item/adapted/FourthVisualVariants.ets",
+          "preview_files": [
+            "variants/communication_conversation_item/preview/ConversationItem.png"
+          ]
+        },
+        {
+          "candidate_id": "community_hot_list_item",
+          "display_name": "HotListItemView",
+          "arkts_component": "VvCommunityHotListItem",
+          "adapter_component": "HcHotRankingAdapter",
+          "repository": "codelab-multi-community-application",
+          "source": "variants/community_hot_list_item/adapted/ThirdVisualVariants.ets",
+          "preview_files": [
+            "variants/community_hot_list_item/preview/HotListItemView.png"
+          ]
+        },
+        {
+          "candidate_id": "files_public_tab",
+          "display_name": "publicFilesTab",
+          "arkts_component": "VvPublicFilesPanel",
+          "adapter_component": null,
+          "repository": "codelab-files-manager",
+          "source": "variants/files_public_tab/adapted/SixthVisualVariants.ets",
+          "preview_files": [
+            "variants/files_public_tab/preview/PublicFilesTab.png"
+          ]
+        },
+        {
+          "candidate_id": "health_achievement_grid",
+          "display_name": "AchievementComponent",
+          "arkts_component": "VvAchievementGrid",
+          "adapter_component": null,
+          "repository": "codelab-healthy-life",
+          "source": "variants/health_achievement_grid/adapted/FifthVisualVariants.ets",
+          "preview_files": [
+            "variants/health_achievement_grid/preview/AchievementComponent.png"
+          ]
+        },
+        {
+          "candidate_id": "health_task_list",
+          "display_name": "TaskListComponent",
+          "arkts_component": "VvHealthTaskList",
+          "adapter_component": null,
+          "repository": "codelab-healthy-life",
+          "source": "variants/health_task_list/adapted/SixthVisualVariants.ets",
+          "preview_files": [
+            "variants/health_task_list/preview/TaskListComponent.png"
+          ]
+        },
+        {
+          "candidate_id": "linkage_course_item",
+          "display_name": "CourseItem",
+          "arkts_component": "VvLinkageCourseItem",
+          "adapter_component": "HcCourseCardAdapter",
+          "repository": "codelab-second-level-linkage",
+          "source": "variants/linkage_course_item/adapted/InitialVisualVariants.ets",
+          "preview_files": [
+            "variants/linkage_course_item/preview/CourseItem.png"
+          ]
+        },
+        {
+          "candidate_id": "login_mine_title",
+          "display_name": "MineTitleView",
+          "arkts_component": "VvMineProfileHeader",
+          "adapter_component": "HcProfileHeaderVariantAdapter",
+          "repository": "codelab-login",
+          "source": "variants/login_mine_title/adapted/SixthVisualVariants.ets",
+          "preview_files": [
+            "variants/login_mine_title/preview/MineTitleView.png"
+          ]
+        },
+        {
+          "candidate_id": "music_playlist",
+          "display_name": "PlayList",
+          "arkts_component": "VvMusicPlayList",
+          "adapter_component": null,
+          "repository": "codelab-music-home",
+          "source": "variants/music_playlist/adapted/FifthVisualVariants.ets",
+          "preview_files": [
+            "variants/music_playlist/preview/PlayList.png"
+          ]
+        },
+        {
+          "candidate_id": "news_item",
+          "display_name": "NewsItem",
+          "arkts_component": "VvNewsCard",
+          "adapter_component": "HcNewsCardVariantAdapter",
+          "repository": "codelab-news-data",
+          "source": "variants/news_item/adapted/FifthVisualVariants.ets",
+          "preview_files": [
+            "variants/news_item/preview/NewsItem.png"
+          ]
+        },
+        {
+          "candidate_id": "pedometer_completion_status",
+          "display_name": "CompletionStatus",
+          "arkts_component": "VvPedometerCompletion",
+          "adapter_component": null,
+          "repository": "codelab-pedometer",
+          "source": "variants/pedometer_completion_status/adapted/FifthVisualVariants.ets",
+          "preview_files": [
+            "variants/pedometer_completion_status/preview/CompletionStatus.png"
+          ]
+        },
+        {
+          "candidate_id": "pedometer_current_situation",
+          "display_name": "CurrentSituation",
+          "arkts_component": "VvPedometerCurrentSituation",
+          "adapter_component": null,
+          "repository": "codelab-pedometer",
+          "source": "variants/pedometer_current_situation/adapted/ThirdVisualVariants.ets",
+          "preview_files": [
+            "variants/pedometer_current_situation/preview/CurrentSituation.png"
+          ]
+        },
+        {
+          "candidate_id": "pie_image_card",
+          "display_name": "PieImageCard",
+          "arkts_component": "VvPieImageCard",
+          "adapter_component": "HcPieImageCardAdapter",
+          "repository": "pie-design",
+          "source": "variants/pie_image_card/adapted/InitialVisualVariants.ets",
+          "preview_files": [
+            "variants/pie_image_card/preview/PieImageCard-1.jpeg",
+            "variants/pie_image_card/preview/PieImageCard-2.jpeg",
+            "variants/pie_image_card/preview/PieImageCard-3.jpeg"
+          ]
+        },
+        {
+          "candidate_id": "ranking_list_header",
+          "display_name": "ListHeaderComponent",
+          "arkts_component": "VvRankingHeader",
+          "adapter_component": null,
+          "repository": "codelab-ranking",
+          "source": "variants/ranking_list_header/adapted/InitialVisualVariants.ets",
+          "preview_files": [
+            "variants/ranking_list_header/preview/ListHeaderComponent.png"
+          ]
+        },
+        {
+          "candidate_id": "ranking_list_item",
+          "display_name": "ListItemComponent",
+          "arkts_component": "VvRankingItem",
+          "adapter_component": "HcRankingItemAdapter",
+          "repository": "codelab-ranking",
+          "source": "variants/ranking_list_item/adapted/InitialVisualVariants.ets",
+          "preview_files": [
+            "variants/ranking_list_item/preview/ListItemComponent.png"
+          ]
+        },
+        {
+          "candidate_id": "share_knock_guide_card",
+          "display_name": "KnockShareGuideCard",
+          "arkts_component": "VvKnockShareGuideCard",
+          "adapter_component": "HcShareGuideAdapter",
+          "repository": "harmony-share-kit",
+          "source": "variants/share_knock_guide_card/adapted/SeventhVisualVariants.ets",
+          "preview_files": [
+            "variants/share_knock_guide_card/preview/guide_card_context.png"
+          ]
+        },
+        {
+          "candidate_id": "share_more_record_editor",
+          "display_name": "SharedRecord (MoreRecord.ets)",
+          "arkts_component": "VvDynamicRecordList",
+          "adapter_component": null,
+          "repository": "harmony-share-kit",
+          "source": "variants/share_more_record_editor/adapted/SeventhVisualVariants.ets",
+          "preview_files": [
+            "variants/share_more_record_editor/preview/form_action_rows.png"
+          ]
+        },
+        {
+          "candidate_id": "video_recommended_video",
+          "display_name": "RecommendedVideo",
+          "arkts_component": "VvRecommendedVideoGrid",
+          "adapter_component": null,
+          "repository": "codelab-multi-video-application",
+          "source": "variants/video_recommended_video/adapted/SixthVisualVariants.ets",
+          "preview_files": [
+            "variants/video_recommended_video/preview/RecommendedVideo.png"
+          ]
+        },
+        {
+          "candidate_id": "water_flow_item",
+          "display_name": "FlowItemComponent",
+          "arkts_component": "VvWaterFlowItem",
+          "adapter_component": "HcWaterProductAdapter",
+          "repository": "codelab-water-flow",
+          "source": "variants/water_flow_item/adapted/SecondVisualVariants.ets",
+          "preview_files": [
+            "variants/water_flow_item/preview/FlowItemComponent.png"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "搜索、刷新与状态反馈",
+      "count": 8,
+      "components": [
+        {
+          "candidate_id": "community_search_bar",
+          "display_name": "SearchBarView",
+          "arkts_component": "VvCommunitySearchBar",
+          "adapter_component": "HcSearchVariantAdapter",
+          "repository": "codelab-multi-community-application",
+          "source": "variants/community_search_bar/adapted/FourthVisualVariants.ets",
+          "preview_files": [
+            "variants/community_search_bar/preview/SearchBarView.png"
+          ]
+        },
+        {
+          "candidate_id": "news_load_more_layout",
+          "display_name": "LoadMoreLayout",
+          "arkts_component": "VvNewsLoadMore",
+          "adapter_component": "HcNewsStateAdapter",
+          "repository": "codelab-news-data",
+          "source": "variants/news_load_more_layout/adapted/SecondVisualVariants.ets",
+          "preview_files": [
+            "variants/news_load_more_layout/preview/LoadingState.png"
+          ]
+        },
+        {
+          "candidate_id": "news_refresh_load_layout",
+          "display_name": "CustomLayout",
+          "arkts_component": "VvNewsRefreshLoadState",
+          "adapter_component": "HcNewsStateAdapter",
+          "repository": "codelab-news-data",
+          "source": "variants/news_refresh_load_layout/adapted/SecondVisualVariants.ets",
+          "preview_files": [
+            "variants/news_refresh_load_layout/preview/LoadingState.png"
+          ]
+        },
+        {
+          "candidate_id": "scan_code_layout",
+          "display_name": "CodeLayout",
+          "arkts_component": "VvScanCodeOverlay",
+          "adapter_component": "HcScanOverlayAdapter",
+          "repository": "harmony-scan-kit",
+          "source": "variants/scan_code_layout/adapted/SeventhVisualVariants.ets",
+          "preview_files": [
+            "variants/scan_code_layout/preview/code_layout_multi.png"
+          ]
+        },
+        {
+          "candidate_id": "scan_line",
+          "display_name": "ScanLine",
+          "arkts_component": "VvScanLineIndicator",
+          "adapter_component": null,
+          "repository": "harmony-scan-kit",
+          "source": "variants/scan_line/adapted/SeventhVisualVariants.ets",
+          "preview_files": [
+            "variants/scan_line/preview/scan_mask.png"
+          ]
+        },
+        {
+          "candidate_id": "scan_loading",
+          "display_name": "ScanLoading",
+          "arkts_component": "VvScanLoading",
+          "adapter_component": null,
+          "repository": "harmony-scan-kit",
+          "source": "variants/scan_loading/adapted/SecondVisualVariants.ets",
+          "preview_files": [
+            "variants/scan_loading/preview/scan_loading.png"
+          ]
+        },
+        {
+          "candidate_id": "scan_mask_layer",
+          "display_name": "MaskLayer",
+          "arkts_component": "VvScanMaskLayer",
+          "adapter_component": null,
+          "repository": "harmony-scan-kit",
+          "source": "variants/scan_mask_layer/adapted/SeventhVisualVariants.ets",
+          "preview_files": [
+            "variants/scan_mask_layer/preview/scan_mask.png"
+          ]
+        },
+        {
+          "candidate_id": "water_search",
+          "display_name": "SearchComponent",
+          "arkts_component": "VvWaterSearch",
+          "adapter_component": "HcSearchVariantAdapter",
+          "repository": "codelab-water-flow",
+          "source": "variants/water_search/adapted/FourthVisualVariants.ets",
+          "preview_files": [
+            "variants/water_search/preview/SearchComponent.png"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "消息、社区与社交",
+      "count": 4,
+      "components": [
+        {
+          "candidate_id": "communication_detail_bottom",
+          "display_name": "ConversationDetailBottom",
+          "arkts_component": "VvConversationComposer",
+          "adapter_component": null,
+          "repository": "codelab-multi-device-communication",
+          "source": "variants/communication_detail_bottom/adapted/FourthVisualVariants.ets",
+          "preview_files": [
+            "variants/communication_detail_bottom/preview/ConversationDetailBottom.png"
+          ]
+        },
+        {
+          "candidate_id": "community_micro_blog",
+          "display_name": "MicroBlogView",
+          "arkts_component": "VvCommunityMicroBlog",
+          "adapter_component": null,
+          "repository": "codelab-multi-community-application",
+          "source": "variants/community_micro_blog/adapted/SixthVisualVariants.ets",
+          "preview_files": [
+            "variants/community_micro_blog/preview/MicroBlogView.png"
+          ]
+        },
+        {
+          "candidate_id": "pie_chat_message_bubble",
+          "display_name": "PieChatMessageBubble",
+          "arkts_component": "VvPieChatBubble",
+          "adapter_component": "HcPieMessageAdapter",
+          "repository": "pie-design",
+          "source": "variants/pie_chat_message_bubble/adapted/InitialVisualVariants.ets",
+          "preview_files": [
+            "variants/pie_chat_message_bubble/preview/PieChatMessageBubble-1.png",
+            "variants/pie_chat_message_bubble/preview/PieChatMessageBubble-2.png"
+          ]
+        },
+        {
+          "candidate_id": "swiper_comment_actions",
+          "display_name": "CommentView",
+          "arkts_component": "VvShortVideoActionRail",
+          "adapter_component": null,
+          "repository": "codelab-swiper",
+          "source": "variants/swiper_comment_actions/adapted/SixthVisualVariants.ets",
+          "preview_files": [
+            "variants/swiper_comment_actions/preview/CommentView.png"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "图片与图像编辑",
+      "count": 8,
+      "components": [
+        {
+          "candidate_id": "campus_image_animation",
+          "display_name": "ImageAnimation",
+          "arkts_component": "VvCampusImageStack",
+          "adapter_component": null,
+          "repository": "codelab-ox-horn-campus",
+          "source": "variants/campus_image_animation/adapted/SixthVisualVariants.ets",
+          "preview_files": [
+            "variants/campus_image_animation/preview/ImageAnimation.png"
+          ]
+        },
+        {
+          "candidate_id": "campus_image_dialog",
+          "display_name": "ImageView",
+          "arkts_component": "VvCampusImageDialog",
+          "adapter_component": null,
+          "repository": "codelab-ox-horn-campus",
+          "source": "variants/campus_image_dialog/adapted/FinalVisualVariants.ets",
+          "preview_files": [
+            "variants/campus_image_dialog/preview/ImageView.png"
+          ]
+        },
+        {
+          "candidate_id": "image_adjustment_tabs",
+          "display_name": "AdjustContentView",
+          "arkts_component": "VvImageAdjustmentTabs",
+          "adapter_component": null,
+          "repository": "codelab-image-edit",
+          "source": "variants/image_adjustment_tabs/adapted/SixthVisualVariants.ets",
+          "preview_files": [
+            "variants/image_adjustment_tabs/preview/AdjustContentView.png"
+          ]
+        },
+        {
+          "candidate_id": "image_crop_ratio_selector",
+          "display_name": "CropRatioSelectorPattern",
+          "arkts_component": "VvCropRatioSelector",
+          "adapter_component": "HcImageEditControlsAdapter",
+          "repository": "codelab-image-edit",
+          "source": "variants/image_crop_ratio_selector/adapted/FinalVisualVariants.ets",
+          "preview_files": [
+            "variants/image_crop_ratio_selector/preview/CropRatioSelectorPattern.png"
+          ]
+        },
+        {
+          "candidate_id": "image_rotation_controls",
+          "display_name": "ImageRotationControlsPattern",
+          "arkts_component": "VvImageRotationControls",
+          "adapter_component": "HcImageEditControlsAdapter",
+          "repository": "codelab-image-edit",
+          "source": "variants/image_rotation_controls/adapted/FinalVisualVariants.ets",
+          "preview_files": [
+            "variants/image_rotation_controls/preview/ImageRotationControlsPattern.png"
+          ]
+        },
+        {
+          "candidate_id": "picture_thumbnail",
+          "display_name": "ThumbnailView",
+          "arkts_component": "VvPictureThumbnail",
+          "adapter_component": null,
+          "repository": "sample-picture-preview",
+          "source": "variants/picture_thumbnail/adapted/InitialVisualVariants.ets",
+          "preview_files": [
+            "variants/picture_thumbnail/preview/ThumbnailView.png"
+          ]
+        },
+        {
+          "candidate_id": "picture_zoom_image",
+          "display_name": "ImageItemView",
+          "arkts_component": "VvZoomableImage",
+          "adapter_component": "HcImageViewerVariantAdapter",
+          "repository": "sample-picture-preview",
+          "source": "variants/picture_zoom_image/adapted/SixthVisualVariants.ets",
+          "preview_files": [
+            "variants/picture_zoom_image/preview/ImageItemView.png"
+          ]
+        },
+        {
+          "candidate_id": "swiper_picture_sort",
+          "display_name": "PictureSort",
+          "arkts_component": "VvPictureSort",
+          "adapter_component": "HcMediaGridAdapter",
+          "repository": "codelab-swiper",
+          "source": "variants/swiper_picture_sort/adapted/ThirdVisualVariants.ets",
+          "preview_files": [
+            "variants/swiper_picture_sort/preview/PictureSort.png"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "音频、视频与媒体",
+      "count": 5,
+      "components": [
+        {
+          "candidate_id": "music_album_component",
+          "display_name": "AlbumComponent",
+          "arkts_component": "VvMusicAlbumHeader",
+          "adapter_component": null,
+          "repository": "codelab-music-home",
+          "source": "variants/music_album_component/adapted/SixthVisualVariants.ets",
+          "preview_files": [
+            "variants/music_album_component/preview/AlbumComponent.png"
+          ]
+        },
+        {
+          "candidate_id": "music_control_area_component",
+          "display_name": "ControlAreaComponent",
+          "arkts_component": "VvMusicControlArea",
+          "adapter_component": "HcMediaControlsVariantAdapter",
+          "repository": "codelab-music-home",
+          "source": "variants/music_control_area_component/adapted/FifthVisualVariants.ets",
+          "preview_files": [
+            "variants/music_control_area_component/preview/ControlAreaComponent.png"
+          ]
+        },
+        {
+          "candidate_id": "music_mini_player",
+          "display_name": "Player",
+          "arkts_component": "VvMusicMiniPlayer",
+          "adapter_component": "HcMiniPlayerVariantAdapter",
+          "repository": "codelab-music-home",
+          "source": "variants/music_mini_player/adapted/SeventhVisualVariants.ets",
+          "preview_files": [
+            "variants/music_mini_player/preview/Player.png"
+          ]
+        },
+        {
+          "candidate_id": "swiper_banner",
+          "display_name": "Banner",
+          "arkts_component": "VvMediaBanner",
+          "adapter_component": null,
+          "repository": "codelab-swiper",
+          "source": "variants/swiper_banner/adapted/FifthVisualVariants.ets",
+          "preview_files": [
+            "variants/swiper_banner/preview/Banner.png"
+          ]
+        },
+        {
+          "candidate_id": "swiper_description",
+          "display_name": "DescriptionView",
+          "arkts_component": "VvSwiperDescription",
+          "adapter_component": null,
+          "repository": "codelab-swiper",
+          "source": "variants/swiper_description/adapted/SecondVisualVariants.ets",
+          "preview_files": [
+            "variants/swiper_description/preview/DescriptionView.png"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "弹窗与选择器",
+      "count": 5,
+      "components": [
+        {
+          "candidate_id": "canvas_prize_dialog",
+          "display_name": "PrizeDialog",
+          "arkts_component": "VvPrizeDialogContent",
+          "adapter_component": null,
+          "repository": "codelab-canvas-component",
+          "source": "variants/canvas_prize_dialog/adapted/FourthVisualVariants.ets",
+          "preview_files": [
+            "variants/canvas_prize_dialog/preview/PrizeDialog.png"
+          ]
+        },
+        {
+          "candidate_id": "dialog_hobby_multi_select",
+          "display_name": "HobbyMultiSelectDialog",
+          "arkts_component": "VvHobbyMultiSelectDialog",
+          "adapter_component": "HcChoiceDialogAdapter",
+          "repository": "codelab-multiple-dialog",
+          "source": "variants/dialog_hobby_multi_select/adapted/SeventhVisualVariants.ets",
+          "preview_files": [
+            "variants/dialog_hobby_multi_select/preview/HobbyMultiSelectDialog.png"
+          ]
+        },
+        {
+          "candidate_id": "dialog_save_confirm",
+          "display_name": "SaveConfirmDialogPattern",
+          "arkts_component": "VvSaveConfirmDialog",
+          "adapter_component": "HcChoiceDialogAdapter",
+          "repository": "codelab-multiple-dialog",
+          "source": "variants/dialog_save_confirm/adapted/SeventhVisualVariants.ets",
+          "preview_files": [
+            "variants/dialog_save_confirm/preview/SaveConfirmDialogPattern.png"
+          ]
+        },
+        {
+          "candidate_id": "health_task_check_in",
+          "display_name": "taskClockDialogBuilder",
+          "arkts_component": "VvHealthCheckInDialog",
+          "adapter_component": "HcHealthTaskVariantAdapter",
+          "repository": "codelab-healthy-life",
+          "source": "variants/health_task_check_in/adapted/FinalVisualVariants.ets",
+          "preview_files": [
+            "variants/health_task_check_in/preview/TaskClockCustomDialog.png"
+          ]
+        },
+        {
+          "candidate_id": "scan_picker_dialog",
+          "display_name": "PickerDialog",
+          "arkts_component": "VvScanPickerDialog",
+          "adapter_component": null,
+          "repository": "harmony-scan-kit",
+          "source": "variants/scan_picker_dialog/adapted/FifthVisualVariants.ets",
+          "preview_files": [
+            "variants/scan_picker_dialog/preview/picker_dialog_context.png"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "地图、校园与路线",
+      "count": 1,
+      "components": [
+        {
+          "candidate_id": "campus_map_panel",
+          "display_name": "CustomPanel",
+          "arkts_component": "VvCampusMapPanel",
+          "adapter_component": "HcCampusPanelAdapter",
+          "repository": "codelab-ox-horn-campus",
+          "source": "variants/campus_map_panel/adapted/FinalVisualVariants.ets",
+          "preview_files": [
+            "variants/campus_map_panel/preview/CustomPanel.png"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "健康与任务",
+      "count": 2,
+      "components": [
+        {
+          "candidate_id": "health_task_editor",
+          "display_name": "EditTaskComponent",
+          "arkts_component": "VvHealthTaskEditor",
+          "adapter_component": "HcHealthTaskVariantAdapter",
+          "repository": "codelab-healthy-life",
+          "source": "variants/health_task_editor/adapted/FinalVisualVariants.ets",
+          "preview_files": [
+            "variants/health_task_editor/preview/EditTaskComponent.png"
+          ]
+        },
+        {
+          "candidate_id": "health_week_calendar",
+          "display_name": "WeekCalendarComponent",
+          "arkts_component": "VvWeekCalendar",
+          "adapter_component": null,
+          "repository": "codelab-healthy-life",
+          "source": "variants/health_week_calendar/adapted/FourthVisualVariants.ets",
+          "preview_files": [
+            "variants/health_week_calendar/preview/WeekCalendarComponent.png"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "购物与商品",
+      "count": 2,
+      "components": [
+        {
+          "candidate_id": "cart_checkout_statistics",
+          "display_name": "StatisticsView",
+          "arkts_component": "VvCartCheckout",
+          "adapter_component": null,
+          "repository": "codelab-shopping-cart-v2",
+          "source": "variants/cart_checkout_statistics/adapted/FourthVisualVariants.ets",
+          "preview_files": [
+            "variants/cart_checkout_statistics/preview/StatisticsView.png"
+          ]
+        },
+        {
+          "candidate_id": "water_flow_grid",
+          "display_name": "WaterFlowComponent",
+          "arkts_component": "VvMasonryGrid",
+          "adapter_component": null,
+          "repository": "codelab-water-flow",
+          "source": "variants/water_flow_grid/adapted/SeventhVisualVariants.ets",
+          "preview_files": [
+            "variants/water_flow_grid/preview/WaterFlowComponent.png"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "特殊视觉与互动",
+      "count": 1,
+      "components": [
+        {
+          "candidate_id": "canvas_lottery_wheel",
+          "display_name": "LotteryWheelCanvas",
+          "arkts_component": "VvLotteryWheel",
+          "adapter_component": null,
+          "repository": "codelab-canvas-component",
+          "source": "variants/canvas_lottery_wheel/adapted/FinalVisualVariants.ets",
+          "preview_files": [
+            "variants/canvas_lottery_wheel/preview/LotteryWheelCanvas.png"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "其他独立组件",
+      "count": 6,
+      "components": [
+        {
+          "candidate_id": "files_application_tab",
+          "display_name": "ApplicationFileTab",
+          "arkts_component": "VvApplicationFileTab",
+          "adapter_component": null,
+          "repository": "codelab-files-manager",
+          "source": "variants/files_application_tab/adapted/ThirdVisualVariants.ets",
+          "preview_files": [
+            "variants/files_application_tab/preview/ApplicationFileTab.png"
+          ]
+        },
+        {
+          "candidate_id": "linkage_classify_item",
+          "display_name": "ClassifyItem",
+          "arkts_component": "VvLinkageClassifyItem",
+          "adapter_component": null,
+          "repository": "codelab-second-level-linkage",
+          "source": "variants/linkage_classify_item/adapted/InitialVisualVariants.ets",
+          "preview_files": [
+            "variants/linkage_classify_item/preview/ClassifyItem.png"
+          ]
+        },
+        {
+          "candidate_id": "login_title",
+          "display_name": "LoginTitle",
+          "arkts_component": "VvLoginBrandHeader",
+          "adapter_component": null,
+          "repository": "codelab-login",
+          "source": "variants/login_title/adapted/FifthVisualVariants.ets",
+          "preview_files": [
+            "variants/login_title/preview/LoginTitle.png"
+          ]
+        },
+        {
+          "candidate_id": "scan_bottom",
+          "display_name": "ScanBottom",
+          "arkts_component": "VvScanBottomBar",
+          "adapter_component": null,
+          "repository": "harmony-scan-kit",
+          "source": "variants/scan_bottom/adapted/SeventhVisualVariants.ets",
+          "preview_files": [
+            "variants/scan_bottom/preview/bottom_icon_action.png"
+          ]
+        },
+        {
+          "candidate_id": "swiper_movie_sort",
+          "display_name": "MovieSort",
+          "arkts_component": "VvMovieSort",
+          "adapter_component": "HcMediaGridAdapter",
+          "repository": "codelab-swiper",
+          "source": "variants/swiper_movie_sort/adapted/ThirdVisualVariants.ets",
+          "preview_files": [
+            "variants/swiper_movie_sort/preview/MovieSort.png"
+          ]
+        },
+        {
+          "candidate_id": "water_swiper",
+          "display_name": "SwiperComponent",
+          "arkts_component": "VvWaterSwiper",
+          "adapter_component": null,
+          "repository": "codelab-water-flow",
+          "source": "variants/water_swiper/adapted/SecondVisualVariants.ets",
+          "preview_files": [
+            "variants/water_swiper/preview/SwiperComponent.png"
+          ]
+        }
+      ]
+    }
+  ]
+}

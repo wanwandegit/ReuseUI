@@ -1,0 +1,41 @@
+{
+  "candidate_id": "campus_subtitle_item",
+  "display_name": "SubTitleItem",
+  "repository": "codelab-ox-horn-campus",
+  "group": "cards_content",
+  "category": "section_title",
+  "grade": "A",
+  "original_source": "upstream_code/codelab-ox-horn-campus/entry/src/main/ets/view/SubTitleItem.ets",
+  "original_snapshot": "variants/campus_subtitle_item/original/SubTitleItem.ets",
+  "preview_status": "context_only",
+  "preview_files": [
+    "variants/campus_subtitle_item/preview/SubTitleItem.png"
+  ],
+  "dependency_flags": [
+    "global_state"
+  ],
+  "relative_imports": [
+    "../common/constants/CommonConstants",
+    "../viewmodel/ZonesItem"
+  ],
+  "resources": [
+    "app.color.font_color_white",
+    "app.float.create_time_margin_bottom",
+    "app.float.font_size_larger",
+    "app.float.font_size_normal",
+    "app.float.picture_top_height",
+    "app.float.star_line_image_height",
+    "app.float.star_line_image_width",
+    "app.float.sub_title_container_height",
+    "app.float.sub_title_margin_bottom",
+    "app.float.sub_title_margin_top",
+    "app.float.zone_title_height",
+    "app.float.zone_title_margin_top"
+  ],
+  "migration_status": "pending",
+  "adapted_source": null,
+  "adapter_source": null,
+  "api23_compile": "pending",
+  "visual_preservation": "original_snapshot_preserved",
+  "adaptation_note": "expose icon and bilingual title resources"
+}

@@ -1,0 +1,44 @@
+{
+  "candidate_id": "share_knock_guide_card",
+  "display_name": "KnockShareGuideCard",
+  "repository": "harmony-share-kit",
+  "group": "cards_content",
+  "category": "guide_carousel_card",
+  "grade": "B",
+  "original_source": "upstream_code/harmony-share-kit/entry/src/main/ets/components/modules/KnockShareGuideCard.ets",
+  "original_snapshot": "variants/share_knock_guide_card/original/KnockShareGuideCard.ets",
+  "preview_status": "context_only",
+  "preview_files": [
+    "variants/share_knock_guide_card/preview/guide_card_context.png"
+  ],
+  "dependency_flags": [
+    "global_state",
+    "system_kit"
+  ],
+  "relative_imports": [
+    "../../utils/Logger"
+  ],
+  "resources": [
+    "sys.color.font_primary",
+    "sys.color.icon_primary",
+    "sys.color.ohos_id_color_text_secondary",
+    "sys.float.Body_M"
+  ],
+  "migration_status": "api23_verified",
+  "adapted_source": "variants/share_knock_guide_card/adapted/SeventhVisualVariants.ets",
+  "adapter_source": "variants/share_knock_guide_card/adapter/SeventhVariantAdapters.ets",
+  "api23_compile": "passed",
+  "visual_preservation": "layout_tree_and_style_behavior_preserved",
+  "adaptation_note": "replace frame resources with generic pages or images",
+  "adapted_component": "VvKnockShareGuideCard",
+  "adapter_component": "HcShareGuideAdapter",
+  "compile_log": "validation/remove_no_preview_compile.log",
+  "dependency_decoupling": "无业务单例依赖，保留原组件结构并将复用数据规范为参数。",
+  "resource_strategy": "原截图和源码资源引用保留在变体包；运行期图片/文案使用 ResourceStr 参数注入，避免依赖原 App 的资源命名空间。",
+  "verification": {
+    "api": 23,
+    "assemble_hap": "passed",
+    "preview_build": "passed",
+    "preview_screenshot": "existing"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "candidate_id": "campus_position_grid",
+  "display_name": "PositionGridView",
+  "repository": "codelab-ox-horn-campus",
+  "group": "maps_special",
+  "category": "map_position_item",
+  "grade": "A",
+  "original_source": "upstream_code/codelab-ox-horn-campus/entry/src/main/ets/view/MapComponent.ets",
+  "original_snapshot": "variants/campus_position_grid/original/MapComponent.ets",
+  "preview_status": "context_only",
+  "preview_files": [
+    "variants/campus_position_grid/preview/PositionGridView.png"
+  ],
+  "dependency_flags": [
+    "global_state",
+    "routing",
+    "media_runtime",
+    "canvas_gesture"
+  ],
+  "relative_imports": [
+    "../viewmodel/AddressItem",
+    "../viewmodel/PositionItem",
+    "../common/constants/CommonConstants",
+    "../common/utils/Logger",
+    "../controller/MapController",
+    "../viewmodel/MapModel",
+    "../viewmodel/MapModel"
+  ],
+  "resources": [
+    "app.color.custom_panel_background",
+    "app.float.map_text_size",
+    "app.float.navigation_column_gap",
+    "app.float.navigation_grid_padding",
+    "app.float.navigation_icon_down",
+    "app.float.navigation_icon_text",
+    "app.float.navigation_panel_icon_margin",
+    "app.float.navigation_panel_icon_size",
+    "app.float.navigation_panel_radius",
+    "app.float.navigation_row_gap",
+    "app.float.navigation_search_height",
+    "app.media.ic_nav_map",
+    "app.media.ic_panel_down",
+    "app.media.ic_panel_up"
+  ],
+  "migration_status": "pending",
+  "adapted_source": null,
+  "adapter_source": null,
+  "api23_compile": "pending",
+  "visual_preservation": "original_snapshot_preserved",
+  "adaptation_note": "expose position icon, label, selected state and click callback"
+}

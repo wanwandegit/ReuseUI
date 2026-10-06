@@ -1,0 +1,67 @@
+{
+  "candidate_id": "dialog_birth_date_picker",
+  "display_name": "BirthDatePickerDialogPattern",
+  "repository": "codelab-multiple-dialog",
+  "group": "dialogs_feedback",
+  "category": "date_wheel_picker_dialog",
+  "grade": "B",
+  "original_source": "upstream_code/codelab-multiple-dialog/entry/src/main/ets/pages/PersonalInformation.ets",
+  "original_snapshot": "variants/dialog_birth_date_picker/original/PersonalInformation.ets",
+  "preview_status": "context_only",
+  "preview_files": [
+    "variants/dialog_birth_date_picker/preview/BirthDatePickerDialogPattern.png"
+  ],
+  "dependency_flags": [
+    "global_state",
+    "routing",
+    "system_kit",
+    "media_runtime"
+  ],
+  "relative_imports": [
+    "../view/TextInputComponent",
+    "../view/TextCommonComponent",
+    "../utils/CommonUtils",
+    "../view/Dialog"
+  ],
+  "resources": [
+    "app.media.calendar",
+    "app.media.doc_plaintext_and_pencil",
+    "app.media.dot_grid",
+    "app.media.heart",
+    "app.media.ic_avatar",
+    "app.media.person",
+    "app.media.person_2",
+    "app.strarray.hobbies_data",
+    "app.strarray.sex_array",
+    "app.string.Hobbies_multiple_choices",
+    "app.string.cancel",
+    "app.string.confirm",
+    "app.string.date_of_birth",
+    "app.string.hobbies_and_interests",
+    "app.string.male",
+    "app.string.nickname",
+    "app.string.personalInformation",
+    "app.string.personal_signature",
+    "app.string.save",
+    "app.string.save_successfully",
+    "app.string.sex",
+    "app.string.tips"
+  ],
+  "migration_status": "api23_verified",
+  "adapted_source": "variants/dialog_birth_date_picker/adapted/SeventhVisualVariants.ets",
+  "adapter_source": "variants/dialog_birth_date_picker/adapter/SeventhVariantAdapters.ets",
+  "api23_compile": "passed",
+  "visual_preservation": "layout_tree_and_style_behavior_preserved",
+  "adaptation_note": "extract the date picker builder and expose initial date, date range and confirmation callback",
+  "adapted_component": "VvBirthDatePickerDialog",
+  "adapter_component": "HcChoiceDialogAdapter",
+  "compile_log": "validation/remove_no_preview_compile.log",
+  "dependency_decoupling": "无业务单例依赖，保留原组件结构并将复用数据规范为参数。",
+  "resource_strategy": "原截图和源码资源引用保留在变体包；运行期图片/文案使用 ResourceStr 参数注入，避免依赖原 App 的资源命名空间。",
+  "verification": {
+    "api": 23,
+    "assemble_hap": "passed",
+    "preview_build": "passed",
+    "preview_screenshot": "existing"
+  }
+}

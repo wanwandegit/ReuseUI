@@ -1,0 +1,32 @@
+{
+  "candidate_id": "pie_menu",
+  "display_name": "PieMenu",
+  "repository": "pie-design",
+  "group": "navigation",
+  "category": "hierarchical_menu",
+  "grade": "B",
+  "original_source": "upstream_code/pie-design/libPieDesign/src/main/ets/components/menu/PieMenu.ets",
+  "original_snapshot": "variants/pie_menu/original/PieMenu.ets",
+  "preview_status": "ready",
+  "preview_files": [
+    "variants/pie_menu/preview/PieMenu-1.png"
+  ],
+  "dependency_flags": [
+    "global_state",
+    "media_runtime"
+  ],
+  "relative_imports": [
+    "../../controller/PieMenuCcontroller",
+    "../../types/PieColor",
+    "../../types/PieMenuNode"
+  ],
+  "resources": [
+    "sys.media.ohos_ic_public_arrow_right"
+  ],
+  "migration_status": "pending",
+  "adapted_source": null,
+  "adapter_source": null,
+  "api23_compile": "pending",
+  "visual_preservation": "original_snapshot_preserved",
+  "adaptation_note": "isolate menu node and controller dependencies"
+}

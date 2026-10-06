@@ -1,0 +1,13 @@
+{
+ "set": "UIReuse30",
+ "page": 23,
+ "components": [
+  "VvPedometerCompletion",
+  "VvScanLineIndicator"
+ ],
+ "english_names": [
+  "CompletionStatus",
+  "ScanLine"
+ ],
+ "note": ""
+}

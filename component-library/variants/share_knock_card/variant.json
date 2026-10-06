@@ -1,0 +1,61 @@
+{
+  "candidate_id": "share_knock_card",
+  "display_name": "KnockShareCard",
+  "repository": "harmony-share-kit",
+  "group": "cards_content",
+  "category": "state_card_group",
+  "grade": "C",
+  "original_source": "upstream_code/harmony-share-kit/entry/src/main/ets/components/subpages/KnockShareCard.ets",
+  "original_snapshot": "variants/share_knock_card/original/KnockShareCard.ets",
+  "preview_status": "context_only",
+  "preview_files": [
+    "variants/share_knock_card/preview/guide_card_context.png"
+  ],
+  "dependency_flags": [
+    "global_state",
+    "routing",
+    "system_kit",
+    "media_runtime"
+  ],
+  "relative_imports": [
+    "../../utils/Logger"
+  ],
+  "resources": [
+    "app.media.knock_immersive",
+    "app.media.knock_purity",
+    "app.media.knock_white",
+    "app.string.immersive_description",
+    "app.string.immersive_title",
+    "app.string.knock_click",
+    "app.string.knock_close_other",
+    "app.string.knock_image_lower_limit",
+    "app.string.knock_image_upper_limit",
+    "app.string.knock_immersive_title",
+    "app.string.knock_listening",
+    "app.string.knock_no_title",
+    "app.string.knock_purity_title",
+    "app.string.knock_white_title",
+    "app.string.navigation_toolbar_function",
+    "app.string.white_description",
+    "app.string.white_title"
+  ],
+  "migration_status": "excluded_after_visual_review",
+  "adapted_source": null,
+  "adapter_source": null,
+  "api23_compile": "not_applicable",
+  "visual_preservation": "layout_tree_and_style_behavior_preserved",
+  "adaptation_note": "extract a generic state preview card",
+  "adapted_component": null,
+  "adapter_component": null,
+  "compile_log": "validation/remove_no_preview_compile.log",
+  "dependency_decoupling": "无业务单例依赖，保留原组件结构并将复用数据规范为参数。",
+  "resource_strategy": "原截图和源码资源引用保留在变体包；运行期图片/文案使用 ResourceStr 参数注入，避免依赖原 App 的资源命名空间。",
+  "verification": {
+    "api": 23,
+    "assemble_hap": "not_applicable",
+    "preview_build": "not_applicable",
+    "preview_screenshot": "retained_as_research_evidence"
+  },
+  "exclusion_reason": "visual_fidelity_mismatch_after_manual_review",
+  "visual_review_note": "原组件三套图片状态与碰一碰监听视觉被替换成通用占位卡。"
+}

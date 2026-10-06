@@ -1,0 +1,64 @@
+{
+  "candidate_id": "pedometer_input_dialog",
+  "display_name": "InputDialog",
+  "repository": "codelab-pedometer",
+  "group": "dialogs_feedback",
+  "category": "numeric_input_dialog",
+  "grade": "A",
+  "original_source": "upstream_code/codelab-pedometer/entry/src/main/ets/view/InputDialog.ets",
+  "original_snapshot": "variants/pedometer_input_dialog/original/InputDialog.ets",
+  "preview_status": "context_only",
+  "preview_files": [
+    "variants/pedometer_input_dialog/preview/InputDialog.png"
+  ],
+  "dependency_flags": [
+    "global_state"
+  ],
+  "relative_imports": [
+    "../common/constants/CommonConstants"
+  ],
+  "resources": [
+    "app.color.divider",
+    "app.color.input_text_font",
+    "app.color.step_text_font",
+    "app.float.dialog_border_radius",
+    "app.float.divider_height",
+    "app.float.input_font_size",
+    "app.float.input_margin_bottom",
+    "app.float.input_margin_left",
+    "app.float.input_margin_top",
+    "app.float.input_text_font_size",
+    "app.float.input_text_height",
+    "app.float.row_margin_bottom",
+    "app.float.row_margin_left",
+    "app.float.row_margin_top",
+    "app.float.text_font_size",
+    "app.float.text_height",
+    "app.float.text_margin_bottom",
+    "app.float.text_margin_left",
+    "app.float.text_margin_right",
+    "app.float.text_margin_top",
+    "app.float.text_width",
+    "app.string.cancel",
+    "app.string.confirm",
+    "app.string.placeholder",
+    "app.string.steps"
+  ],
+  "migration_status": "api23_verified",
+  "adapted_source": "variants/pedometer_input_dialog/adapted/SixthVisualVariants.ets",
+  "adapter_source": null,
+  "api23_compile": "passed",
+  "visual_preservation": "layout_tree_and_style_behavior_preserved",
+  "adaptation_note": "expose title, value, validation, confirm and cancel callbacks",
+  "adapted_component": "VvStepGoalDialog",
+  "adapter_component": null,
+  "compile_log": "validation/remove_no_preview_compile.log",
+  "dependency_decoupling": "无业务单例依赖，保留原组件结构并将复用数据规范为参数。",
+  "resource_strategy": "原截图和源码资源引用保留在变体包；运行期图片/文案使用 ResourceStr 参数注入，避免依赖原 App 的资源命名空间。",
+  "verification": {
+    "api": 23,
+    "assemble_hap": "passed",
+    "preview_build": "passed",
+    "preview_screenshot": "existing"
+  }
+}

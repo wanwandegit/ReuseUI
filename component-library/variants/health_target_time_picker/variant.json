@@ -1,0 +1,52 @@
+{
+  "candidate_id": "health_target_time_picker",
+  "display_name": "targetSettingDialogBuilder",
+  "repository": "codelab-healthy-life",
+  "group": "dialogs_feedback",
+  "category": "target_time_picker_dialog",
+  "grade": "A",
+  "original_source": "upstream_code/codelab-healthy-life/features/healthylife/src/main/ets/views/dialog/TargetSettingDialog.ets",
+  "original_snapshot": "variants/health_target_time_picker/original/TargetSettingDialog.ets",
+  "preview_status": "context_only",
+  "preview_files": [
+    "variants/health_target_time_picker/preview/TargetSettingDialog.png"
+  ],
+  "dependency_flags": [
+    "system_kit"
+  ],
+  "relative_imports": [
+    "../../viewmodel/dialog/TargetSettingDialogParams"
+  ],
+  "resources": [
+    "app.color.text_font_color",
+    "app.float.default_12",
+    "app.float.default_16",
+    "app.float.default_18",
+    "app.float.default_20",
+    "app.float.default_24",
+    "app.float.default_32",
+    "app.float.default_56",
+    "app.float.default_8",
+    "app.string.cancel",
+    "app.string.confirm",
+    "app.string.target_setting",
+    "sys.color.background_primary"
+  ],
+  "migration_status": "api23_verified",
+  "adapted_source": "variants/health_target_time_picker/adapted/SixthVisualVariants.ets",
+  "adapter_source": null,
+  "api23_compile": "passed",
+  "visual_preservation": "layout_tree_and_style_behavior_preserved",
+  "adaptation_note": "expose initial hour/minute, title and confirm/cancel callbacks",
+  "adapted_component": "VvHealthTargetTimePicker",
+  "adapter_component": null,
+  "compile_log": "validation/remove_no_preview_compile.log",
+  "dependency_decoupling": "无业务单例依赖，保留原组件结构并将复用数据规范为参数。",
+  "resource_strategy": "原截图和源码资源引用保留在变体包；运行期图片/文案使用 ResourceStr 参数注入，避免依赖原 App 的资源命名空间。",
+  "verification": {
+    "api": 23,
+    "assemble_hap": "passed",
+    "preview_build": "passed",
+    "preview_screenshot": "existing"
+  }
+}

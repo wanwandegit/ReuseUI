@@ -1,0 +1,13 @@
+{
+ "set": "UIReuse30",
+ "page": 21,
+ "components": [
+  "VvDynamicRecordList",
+  "VvBirthDatePickerDialog"
+ ],
+ "english_names": [
+  "MoreRecord",
+  "BirthDatePickerDialog"
+ ],
+ "note": ""
+}

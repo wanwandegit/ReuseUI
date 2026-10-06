@@ -1,0 +1,15 @@
+{
+ "set": "UIReuse30",
+ "page": 5,
+ "components": [
+  "VvNewsTabBar",
+  "VvNewsCard",
+  "VvCommunityBottomTabs"
+ ],
+ "english_names": [
+  "NewsTabBar",
+  "NewsItem",
+  "TabContentView"
+ ],
+ "note": ""
+}

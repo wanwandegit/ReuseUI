@@ -1,0 +1,31 @@
+{
+  "candidate_id": "swiper_picture_view",
+  "display_name": "PictureView",
+  "repository": "codelab-swiper",
+  "group": "cards_content",
+  "category": "media_card",
+  "grade": "A",
+  "original_source": "upstream_code/codelab-swiper/entry/src/main/ets/view/common/PictureView.ets",
+  "original_snapshot": "variants/swiper_picture_view/original/PictureView.ets",
+  "preview_status": "context_only",
+  "preview_files": [
+    "variants/swiper_picture_view/preview/PictureView.png"
+  ],
+  "dependency_flags": [
+    "routing",
+    "system_kit"
+  ],
+  "relative_imports": [
+    "../../viewmodel/PictureItem",
+    "../../common/constants/CommonConstant"
+  ],
+  "resources": [
+    "app.float.opacity_light"
+  ],
+  "migration_status": "pending",
+  "adapted_source": null,
+  "adapter_source": null,
+  "api23_compile": "pending",
+  "visual_preservation": "original_snapshot_preserved",
+  "adaptation_note": "expose image, title, subtitle, size and click event"
+}

@@ -1,0 +1,13 @@
+{
+ "set": "UIReuse30",
+ "page": 22,
+ "components": [
+  "VvCommunitySearchBar",
+  "VvBipolarSlider"
+ ],
+ "english_names": [
+  "SearchBarView",
+  "SliderComponent"
+ ],
+ "note": ""
+}

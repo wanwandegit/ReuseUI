@@ -1,0 +1,41 @@
+{
+  "candidate_id": "news_tab_bar",
+  "display_name": "TabBar",
+  "repository": "codelab-news-data",
+  "group": "navigation",
+  "category": "category_tabs",
+  "grade": "B",
+  "original_source": "upstream_code/codelab-news-data/entry/src/main/ets/view/TabBar.ets",
+  "original_snapshot": "variants/news_tab_bar/original/TabBar.ets",
+  "preview_status": "context_only",
+  "preview_files": [
+    "variants/news_tab_bar/preview/TabBar.png"
+  ],
+  "dependency_flags": [],
+  "relative_imports": [
+    "../view/NewsList",
+    "../common/constant/CommonConstant",
+    "../viewmodel/NewsTypeModel",
+    "../viewmodel/NewsViewModel"
+  ],
+  "resources": [
+    "app.color.fontColor_text3"
+  ],
+  "migration_status": "api23_verified",
+  "adapted_source": "variants/news_tab_bar/adapted/SecondVisualVariants.ets",
+  "adapter_source": "variants/news_tab_bar/adapter/SecondVariantAdapters.ets",
+  "api23_compile": "passed",
+  "visual_preservation": "layout_tree_and_style_behavior_preserved",
+  "adaptation_note": "replace NewsViewModel and embedded lists with tab items and change event",
+  "adapted_component": "VvNewsTabBar",
+  "adapter_component": "HcContentTabsAdapter",
+  "compile_log": "validation/remove_no_preview_compile.log",
+  "dependency_decoupling": "移除 NewsViewModel 网络/状态所有权；标签数组、选中项和切换事件由外部传入。",
+  "resource_strategy": "原截图和源码资源引用保留在变体包；运行期图片/文案使用 ResourceStr 参数注入，避免依赖原 App 的资源命名空间。",
+  "verification": {
+    "api": 23,
+    "assemble_hap": "passed",
+    "preview_build": "passed",
+    "preview_screenshot": "existing"
+  }
+}

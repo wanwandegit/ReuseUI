@@ -1,0 +1,38 @@
+{
+  "candidate_id": "image_bipolar_slider",
+  "display_name": "SliderComponent",
+  "repository": "codelab-image-edit",
+  "group": "forms_inputs",
+  "category": "bipolar_slider",
+  "grade": "A",
+  "original_source": "upstream_code/codelab-image-edit/entry/src/main/ets/view/SliderComponent.ets",
+  "original_snapshot": "variants/image_bipolar_slider/original/SliderComponent.ets",
+  "preview_status": "context_only",
+  "preview_files": [
+    "variants/image_bipolar_slider/preview/SliderComponent.png"
+  ],
+  "dependency_flags": [
+    "canvas_gesture"
+  ],
+  "relative_imports": [],
+  "resources": [
+    "sys.color.brand_font"
+  ],
+  "migration_status": "api23_verified",
+  "adapted_source": "variants/image_bipolar_slider/adapted/FourthVisualVariants.ets",
+  "adapter_source": null,
+  "api23_compile": "passed",
+  "visual_preservation": "layout_tree_and_style_behavior_preserved",
+  "adaptation_note": "expose min, max, current value, track width and value-change callback",
+  "adapted_component": "VvBipolarSlider",
+  "adapter_component": null,
+  "compile_log": "validation/remove_no_preview_compile.log",
+  "dependency_decoupling": "保留 -100 到 100 的双极语义与中点刻度；数值变化通过回调暴露。",
+  "resource_strategy": "原截图和源码资源引用保留在变体包；运行期图片/文案使用 ResourceStr 参数注入，避免依赖原 App 的资源命名空间。",
+  "verification": {
+    "api": 23,
+    "assemble_hap": "passed",
+    "preview_build": "passed",
+    "preview_screenshot": "existing"
+  }
+}

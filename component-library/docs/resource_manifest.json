@@ -1,0 +1,418 @@
+[
+  {
+    "resource": "vv_music_album.png",
+    "role": "fixed",
+    "consumer": "VvMusicAlbumHeader / VvMusicMiniPlayer",
+    "repository": "codelab-music-home",
+    "source": "features/musiclist/src/main/resources/base/media/ic_album.png",
+    "bytes": 1777829
+  },
+  {
+    "resource": "vv_music_previous.svg",
+    "role": "fixed",
+    "consumer": "VvMusicControlArea",
+    "repository": "codelab-music-home",
+    "source": "features/musiclist/src/main/resources/base/media/ic_public_forward.svg",
+    "bytes": 1201
+  },
+  {
+    "resource": "vv_music_play.svg",
+    "role": "fixed",
+    "consumer": "VvMusicControlArea",
+    "repository": "codelab-music-home",
+    "source": "features/musiclist/src/main/resources/base/media/ic_public_play.svg",
+    "bytes": 1194
+  },
+  {
+    "resource": "vv_music_pause.svg",
+    "role": "fixed",
+    "consumer": "VvMusicControlArea",
+    "repository": "codelab-music-home",
+    "source": "features/musiclist/src/main/resources/base/media/ic_public_pause.svg",
+    "bytes": 1284
+  },
+  {
+    "resource": "vv_music_next.svg",
+    "role": "fixed",
+    "consumer": "VvMusicControlArea",
+    "repository": "codelab-music-home",
+    "source": "features/musiclist/src/main/resources/base/media/ic_public_next.svg",
+    "bytes": 1101
+  },
+  {
+    "resource": "vv_playlist_play_all.svg",
+    "role": "fixed",
+    "consumer": "VvMusicPlayList",
+    "repository": "codelab-music-home",
+    "source": "features/musiclist/src/main/resources/base/media/ic_play_all.svg",
+    "bytes": 1264
+  },
+  {
+    "resource": "vv_playlist_order.svg",
+    "role": "fixed",
+    "consumer": "VvMusicPlayList",
+    "repository": "codelab-music-home",
+    "source": "features/musiclist/src/main/resources/base/media/ic_order_play.svg",
+    "bytes": 1394
+  },
+  {
+    "resource": "vv_playlist_sort.svg",
+    "role": "fixed",
+    "consumer": "VvMusicPlayList",
+    "repository": "codelab-music-home",
+    "source": "features/musiclist/src/main/resources/base/media/ic_sort_list.svg",
+    "bytes": 2760
+  },
+  {
+    "resource": "vv_playlist_more.svg",
+    "role": "fixed",
+    "consumer": "VvMusicPlayList",
+    "repository": "codelab-music-home",
+    "source": "features/musiclist/src/main/resources/base/media/ic_list_more.svg",
+    "bytes": 1022
+  },
+  {
+    "resource": "vv_player_play.svg",
+    "role": "fixed",
+    "consumer": "VvMusicMiniPlayer",
+    "repository": "codelab-music-home",
+    "source": "features/musiclist/src/main/resources/base/media/ic_play.svg",
+    "bytes": 1273
+  },
+  {
+    "resource": "vv_player_pause.svg",
+    "role": "fixed",
+    "consumer": "VvMusicMiniPlayer",
+    "repository": "codelab-music-home",
+    "source": "features/musiclist/src/main/resources/base/media/ic_pause.svg",
+    "bytes": 2326
+  },
+  {
+    "resource": "vv_player_next.svg",
+    "role": "fixed",
+    "consumer": "VvMusicMiniPlayer",
+    "repository": "codelab-music-home",
+    "source": "features/musiclist/src/main/resources/base/media/ic_next.svg",
+    "bytes": 1818
+  },
+  {
+    "resource": "vv_message_emoji.svg",
+    "role": "fixed",
+    "consumer": "VvConversationComposer",
+    "repository": "codelab-multi-device-communication",
+    "source": "features/home/src/main/resources/base/media/ic_public_emoji.svg",
+    "bytes": 1676
+  },
+  {
+    "resource": "vv_message_add.svg",
+    "role": "fixed",
+    "consumer": "VvConversationComposer",
+    "repository": "codelab-multi-device-communication",
+    "source": "features/home/src/main/resources/base/media/ic_public_add_norm.svg",
+    "bytes": 1551
+  },
+  {
+    "resource": "vv_search.svg",
+    "role": "fixed",
+    "consumer": "VvCommunitySearchBar",
+    "repository": "codelab-multi-community-application",
+    "source": "features/hot/src/main/resources/base/media/ic_public_input_search.svg",
+    "bytes": 1841
+  },
+  {
+    "resource": "vv_voice.svg",
+    "role": "fixed",
+    "consumer": "VvCommunitySearchBar",
+    "repository": "codelab-multi-community-application",
+    "source": "features/hot/src/main/resources/base/media/ic_public_voice.svg",
+    "bytes": 1627
+  },
+  {
+    "resource": "vv_rank_back.svg",
+    "role": "fixed",
+    "consumer": "VvRankingTitle",
+    "repository": "codelab-ranking",
+    "source": "entry/src/main/resources/base/media/ic_public_back.svg",
+    "bytes": 1379
+  },
+  {
+    "resource": "vv_rank_refresh.png",
+    "role": "fixed",
+    "consumer": "VvRankingTitle / news loading states",
+    "repository": "codelab-ranking",
+    "source": "entry/src/main/resources/base/media/loading.png",
+    "bytes": 2723
+  },
+  {
+    "resource": "vv_water_search.png",
+    "role": "fixed",
+    "consumer": "VvWaterSearch",
+    "repository": "codelab-water-flow",
+    "source": "entry/src/main/resources/base/media/ic_search.png",
+    "bytes": 3310
+  },
+  {
+    "resource": "vv_water_more.png",
+    "role": "fixed",
+    "consumer": "VvWaterClassify",
+    "repository": "codelab-water-flow",
+    "source": "entry/src/main/resources/base/media/ic_more.png",
+    "bytes": 536
+  },
+  {
+    "resource": "vv_water_split.png",
+    "role": "fixed",
+    "consumer": "VvWaterClassify",
+    "repository": "codelab-water-flow",
+    "source": "entry/src/main/resources/base/media/ic_split_line.png",
+    "bytes": 344
+  },
+  {
+    "resource": "vv_campus_panel_down.png",
+    "role": "fixed",
+    "consumer": "VvCampusMapPanel / VvCampusSwiperCard",
+    "repository": "codelab-ox-horn-campus",
+    "source": "entry/src/main/resources/base/media/ic_panel_down.png",
+    "bytes": 982
+  },
+  {
+    "resource": "vv_campus_panel_up.png",
+    "role": "fixed",
+    "consumer": "VvCampusMapPanel",
+    "repository": "codelab-ox-horn-campus",
+    "source": "entry/src/main/resources/base/media/ic_panel_up.png",
+    "bytes": 1125
+  },
+  {
+    "resource": "vv_campus_train_map.png",
+    "role": "fixed",
+    "consumer": "VvCampusTransitRoutes",
+    "repository": "codelab-ox-horn-campus",
+    "source": "entry/src/main/resources/base/media/ic_train_map.png",
+    "bytes": 390736
+  },
+  {
+    "resource": "vv_rotate_left.png",
+    "role": "fixed",
+    "consumer": "VvImageRotationControls",
+    "repository": "codelab-image-edit",
+    "source": "entry/src/main/resources/base/media/ic_anti_clockwise.png",
+    "bytes": 1788
+  },
+  {
+    "resource": "vv_rotate_right.png",
+    "role": "fixed",
+    "consumer": "VvImageRotationControls",
+    "repository": "codelab-image-edit",
+    "source": "entry/src/main/resources/base/media/ic_clockwise.png",
+    "bytes": 1881
+  },
+  {
+    "resource": "vv_rotate_reset.png",
+    "role": "fixed",
+    "consumer": "VvImageRotationControls",
+    "repository": "codelab-image-edit",
+    "source": "entry/src/main/resources/base/media/ic_reset.png",
+    "bytes": 2975
+  },
+  {
+    "resource": "vv_lottery_background.png",
+    "role": "fixed",
+    "consumer": "VvLotteryWheel",
+    "repository": "codelab-canvas-component",
+    "source": "entry/src/main/resources/base/media/ic_background.png",
+    "bytes": 98462
+  },
+  {
+    "resource": "vv_lottery_center.png",
+    "role": "fixed",
+    "consumer": "VvLotteryWheel / prize demo",
+    "repository": "codelab-canvas-component",
+    "source": "entry/src/main/resources/base/media/ic_center.png",
+    "bytes": 19506
+  },
+  {
+    "resource": "vv_demo_avatar.png",
+    "role": "demo",
+    "consumer": "avatar examples",
+    "repository": "codelab-swiper",
+    "source": "entry/src/main/resources/base/media/head.png",
+    "bytes": 3651
+  },
+  {
+    "resource": "vv_demo_banner_1.png",
+    "role": "demo",
+    "consumer": "image card / banner",
+    "repository": "codelab-swiper",
+    "source": "entry/src/main/resources/base/media/image1.png",
+    "bytes": 441430
+  },
+  {
+    "resource": "vv_demo_banner_2.png",
+    "role": "demo",
+    "consumer": "image card / banner",
+    "repository": "codelab-swiper",
+    "source": "entry/src/main/resources/base/media/image2.png",
+    "bytes": 382373
+  },
+  {
+    "resource": "vv_demo_banner_3.png",
+    "role": "demo",
+    "consumer": "image card / banner",
+    "repository": "codelab-swiper",
+    "source": "entry/src/main/resources/base/media/image3.png",
+    "bytes": 623549
+  },
+  {
+    "resource": "vv_demo_photo_1.png",
+    "role": "demo",
+    "consumer": "picture list",
+    "repository": "codelab-swiper",
+    "source": "entry/src/main/resources/base/media/photo1.png",
+    "bytes": 8150
+  },
+  {
+    "resource": "vv_demo_photo_2.png",
+    "role": "demo",
+    "consumer": "picture list",
+    "repository": "codelab-swiper",
+    "source": "entry/src/main/resources/base/media/photo2.png",
+    "bytes": 13948
+  },
+  {
+    "resource": "vv_demo_movie_1.png",
+    "role": "demo",
+    "consumer": "movie list",
+    "repository": "codelab-swiper",
+    "source": "entry/src/main/resources/base/media/movie1.png",
+    "bytes": 6534
+  },
+  {
+    "resource": "vv_demo_movie_2.png",
+    "role": "demo",
+    "consumer": "movie list",
+    "repository": "codelab-swiper",
+    "source": "entry/src/main/resources/base/media/movie2.png",
+    "bytes": 10383
+  },
+  {
+    "resource": "vv_demo_movie_3.png",
+    "role": "demo",
+    "consumer": "movie list",
+    "repository": "codelab-swiper",
+    "source": "entry/src/main/resources/base/media/movie3.png",
+    "bytes": 10138
+  },
+  {
+    "resource": "vv_demo_product_1.png",
+    "role": "demo",
+    "consumer": "product / water-flow",
+    "repository": "codelab-shopping-cart-v2",
+    "source": "entry/src/main/resources/base/media/1.png",
+    "bytes": 98403
+  },
+  {
+    "resource": "vv_demo_product_2.png",
+    "role": "demo",
+    "consumer": "product / water-flow",
+    "repository": "codelab-shopping-cart-v2",
+    "source": "entry/src/main/resources/base/media/2.png",
+    "bytes": 113203
+  },
+  {
+    "resource": "vv_demo_product_3.png",
+    "role": "demo",
+    "consumer": "product / water-flow",
+    "repository": "codelab-shopping-cart-v2",
+    "source": "entry/src/main/resources/base/media/3.png",
+    "bytes": 101463
+  },
+  {
+    "resource": "vv_demo_course.png",
+    "role": "demo",
+    "consumer": "course / hot topic",
+    "repository": "codelab-second-level-linkage",
+    "source": "entry/src/main/resources/base/media/ic_img_1.png",
+    "bytes": 37418
+  },
+  {
+    "resource": "vv_demo_news.png",
+    "role": "demo",
+    "consumer": "news card",
+    "repository": "codelab-news-data",
+    "source": "entry/src/main/resources/base/media/news.png",
+    "bytes": 4114
+  },
+  {
+    "resource": "vv_demo_login.png",
+    "role": "demo",
+    "consumer": "login brand",
+    "repository": "codelab-login",
+    "source": "entry/src/main/resources/base/media/icon.png",
+    "bytes": 6790
+  },
+  {
+    "resource": "vv_demo_profile.png",
+    "role": "demo",
+    "consumer": "profile",
+    "repository": "codelab-login",
+    "source": "entry/src/main/resources/base/media/ic_account.png",
+    "bytes": 8393
+  },
+  {
+    "resource": "vv_demo_files.png",
+    "role": "demo",
+    "consumer": "file panel",
+    "repository": "codelab-files-manager",
+    "source": "entry/src/main/resources/base/media/img.png",
+    "bytes": 245455
+  },
+  {
+    "resource": "vv_demo_folder.png",
+    "role": "demo",
+    "consumer": "file panel",
+    "repository": "codelab-files-manager",
+    "source": "entry/src/main/resources/base/media/ic_folder_add2.png",
+    "bytes": 893
+  },
+  {
+    "resource": "vv_demo_zoom.png",
+    "role": "demo",
+    "consumer": "thumbnail / zoom",
+    "repository": "sample-picture-preview",
+    "source": "entry/src/main/resources/base/media/ic_image1.png",
+    "bytes": 261559
+  },
+  {
+    "resource": "vv_demo_campus_1.jpg",
+    "role": "demo",
+    "consumer": "campus cards",
+    "repository": "codelab-ox-horn-campus",
+    "source": "entry/src/main/resources/base/media/ic_A_1.jpg",
+    "bytes": 1093527
+  },
+  {
+    "resource": "vv_demo_campus_2.jpg",
+    "role": "demo",
+    "consumer": "campus cards",
+    "repository": "codelab-ox-horn-campus",
+    "source": "entry/src/main/resources/base/media/ic_A_2.jpg",
+    "bytes": 765065
+  },
+  {
+    "resource": "vv_demo_campus_3.jpg",
+    "role": "demo",
+    "consumer": "campus cards",
+    "repository": "codelab-ox-horn-campus",
+    "source": "entry/src/main/resources/base/media/ic_A_3.jpg",
+    "bytes": 1023721
+  },
+  {
+    "resource": "vv_lottery_cake.png",
+    "role": "demo",
+    "consumer": "VvPrizeDialogContent",
+    "repository": "codelab-canvas-component",
+    "source": "entry/src/main/resources/base/media/ic_cake.png",
+    "bytes": 31857
+  }
+]

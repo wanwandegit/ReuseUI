@@ -1,0 +1,38 @@
+{
+  "candidate_id": "communication_home_tab",
+  "display_name": "HomeTab",
+  "repository": "codelab-multi-device-communication",
+  "group": "navigation",
+  "category": "bottom_navigation",
+  "grade": "B",
+  "original_source": "upstream_code/codelab-multi-device-communication/features/home/src/main/ets/views/HomeTab.ets",
+  "original_snapshot": "variants/communication_home_tab/original/HomeTab.ets",
+  "preview_status": "context_only",
+  "preview_files": [
+    "variants/communication_home_tab/preview/HomeTab.png"
+  ],
+  "dependency_flags": [
+    "global_state"
+  ],
+  "relative_imports": [
+    "../viewmodel/BottomTabViewModel",
+    "../constants/HomeConstants"
+  ],
+  "resources": [
+    "app.color.background_color_grey_two",
+    "app.color.focus_color",
+    "app.float.document_text_top",
+    "app.float.home_tab_bottom_lg",
+    "app.float.home_tab_top_lg",
+    "app.float.main_image_size",
+    "app.float.main_image_size_lg",
+    "app.float.micro_font_size",
+    "app.float.text_line_height_three"
+  ],
+  "migration_status": "pending",
+  "adapted_source": null,
+  "adapter_source": null,
+  "api23_compile": "pending",
+  "visual_preservation": "original_snapshot_preserved",
+  "adaptation_note": "replace app routes and tab model with generic navigation item contracts"
+}

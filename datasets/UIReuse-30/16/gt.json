@@ -1,0 +1,13 @@
+{
+ "set": "UIReuse30",
+ "page": 16,
+ "components": [
+  "VvRecommendedVideoGrid",
+  "VvCommunityBottomTabs"
+ ],
+ "english_names": [
+  "RecommendedVideo",
+  "TabContentView"
+ ],
+ "note": "Ground truth maps the design-file components onto library components (not from the vcl library)"
+}

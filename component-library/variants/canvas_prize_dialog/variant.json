@@ -1,0 +1,50 @@
+{
+  "candidate_id": "canvas_prize_dialog",
+  "display_name": "PrizeDialog",
+  "repository": "codelab-canvas-component",
+  "group": "dialogs_feedback",
+  "category": "prize_result_dialog",
+  "grade": "A",
+  "original_source": "upstream_code/codelab-canvas-component/entry/src/main/ets/view/PrizeDialog.ets",
+  "original_snapshot": "variants/canvas_prize_dialog/original/PrizeDialog.ets",
+  "preview_status": "context_only",
+  "preview_files": [
+    "variants/canvas_prize_dialog/preview/PrizeDialog.png"
+  ],
+  "dependency_flags": [
+    "system_kit"
+  ],
+  "relative_imports": [
+    "../viewmodel/PrizeData",
+    "../common/constants/StyleConstants",
+    "../common/constants/CommonConstants"
+  ],
+  "resources": [
+    "app.color.dialog_background",
+    "app.color.text_font_color",
+    "app.float.dialog_font_size",
+    "app.float.dialog_height",
+    "app.float.dialog_image_bottom",
+    "app.float.dialog_image_size",
+    "app.float.dialog_image_top",
+    "app.float.dialog_message_bottom",
+    "app.string.text_confirm"
+  ],
+  "migration_status": "api23_verified",
+  "adapted_source": "variants/canvas_prize_dialog/adapted/FourthVisualVariants.ets",
+  "adapter_source": null,
+  "api23_compile": "passed",
+  "visual_preservation": "layout_tree_and_style_behavior_preserved",
+  "adaptation_note": "expose prize image, title, message and close callback",
+  "adapted_component": "VvPrizeDialogContent",
+  "adapter_component": null,
+  "compile_log": "validation/remove_no_preview_compile.log",
+  "dependency_decoupling": "移除 PrizeData、controller 和矩阵依赖；奖品图、文案和确认事件外部注入。",
+  "resource_strategy": "原截图和源码资源引用保留在变体包；运行期图片/文案使用 ResourceStr 参数注入，避免依赖原 App 的资源命名空间。",
+  "verification": {
+    "api": 23,
+    "assemble_hap": "passed",
+    "preview_build": "passed",
+    "preview_screenshot": "existing"
+  }
+}

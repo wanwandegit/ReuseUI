@@ -1,0 +1,13 @@
+{
+ "set": "UIReuse30",
+ "page": 8,
+ "components": [
+  "VvPedometerCurrentSituation",
+  "VvCommunityBottomTabs"
+ ],
+ "english_names": [
+  "CurrentSituation",
+  "TabContentView"
+ ],
+ "note": ""
+}

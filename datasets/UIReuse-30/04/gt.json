@@ -1,0 +1,13 @@
+{
+ "set": "UIReuse30",
+ "page": 4,
+ "components": [
+  "VvLoginBrandHeader",
+  "VvLoginFormPanel"
+ ],
+ "english_names": [
+  "LoginTitle",
+  "LoginBottom"
+ ],
+ "note": ""
+}

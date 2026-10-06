@@ -1,0 +1,49 @@
+{
+  "candidate_id": "water_search",
+  "display_name": "SearchComponent",
+  "repository": "codelab-water-flow",
+  "group": "forms_inputs",
+  "category": "search_bar",
+  "grade": "A",
+  "original_source": "upstream_code/codelab-water-flow/entry/src/main/ets/view/SearchComponent.ets",
+  "original_snapshot": "variants/water_search/original/SearchComponent.ets",
+  "preview_status": "context_only",
+  "preview_files": [
+    "variants/water_search/preview/SearchComponent.png"
+  ],
+  "dependency_flags": [
+    "media_runtime"
+  ],
+  "relative_imports": [
+    "../common/constants/CommonConstants"
+  ],
+  "resources": [
+    "app.float.search_height",
+    "app.float.search_margin_left",
+    "app.float.search_margin_right",
+    "app.float.search_margin_top",
+    "app.float.search_radius",
+    "app.float.search_swiper_height",
+    "app.float.search_width",
+    "app.float.small_font_size",
+    "app.media.ic_search",
+    "app.string.search_text"
+  ],
+  "migration_status": "api23_verified",
+  "adapted_source": "variants/water_search/adapted/FourthVisualVariants.ets",
+  "adapter_source": "variants/water_search/adapter/FourthVariantAdapters.ets",
+  "api23_compile": "passed",
+  "visual_preservation": "layout_tree_and_style_behavior_preserved",
+  "adaptation_note": "expose query, placeholder and search callback",
+  "adapted_component": "VvWaterSearch",
+  "adapter_component": "HcSearchVariantAdapter",
+  "compile_log": "validation/remove_no_preview_compile.log",
+  "dependency_decoupling": "替换应用资源命名空间；保留白色胶囊搜索入口。",
+  "resource_strategy": "原截图和源码资源引用保留在变体包；运行期图片/文案使用 ResourceStr 参数注入，避免依赖原 App 的资源命名空间。",
+  "verification": {
+    "api": 23,
+    "assemble_hap": "passed",
+    "preview_build": "passed",
+    "preview_screenshot": "existing"
+  }
+}

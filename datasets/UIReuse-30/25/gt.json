@@ -1,0 +1,13 @@
+{
+ "set": "UIReuse30",
+ "page": 25,
+ "components": [
+  "VvMineProfileHeader",
+  "VvCropRatioSelector"
+ ],
+ "english_names": [
+  "MineTitleView",
+  "CropRatioSelector"
+ ],
+ "note": ""
+}

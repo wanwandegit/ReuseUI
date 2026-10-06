@@ -1,0 +1,29 @@
+# Unified line endings: LF in the repository, no conversion on checkout.
+# Otherwise a clone on Windows gets CRLF in .sh files, which will not run on Linux/macOS.
+* text=auto eol=lf
+
+*.sh   text eol=lf
+*.py   text eol=lf
+*.ets  text eol=lf
+*.ts   text eol=lf
+*.js   text eol=lf
+*.json text eol=lf
+*.md   text eol=lf
+
+# Binary assets: no line-ending conversion
+*.png    binary
+*.jpg    binary
+*.jpeg   binary
+*.gif    binary
+*.ico    binary
+*.webp   binary
+*.sketch binary
+*.ttf    binary
+*.otf    binary
+*.woff   binary
+*.woff2  binary
+*.zip    binary
+*.rar    binary
+*.so     binary
+*.dll    binary
+*.exe    binary

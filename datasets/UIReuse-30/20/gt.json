@@ -1,0 +1,13 @@
+{
+ "set": "UIReuse30",
+ "page": 20,
+ "components": [
+  "VvMineSettingItem",
+  "VvLotteryWheel"
+ ],
+ "english_names": [
+  "MineItem",
+  "LotteryWheelCanvas"
+ ],
+ "note": "Ground truth maps the design-file components onto library components (not from the vcl library)"
+}

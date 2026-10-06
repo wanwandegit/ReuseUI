@@ -1,0 +1,15 @@
+{
+ "set": "UIReuse30",
+ "page": 2,
+ "components": [
+  "VvConversationItem",
+  "VvConversationComposer",
+  "VvPieChatBubble"
+ ],
+ "english_names": [
+  "ConversationItem",
+  "ConversationDetailBottom",
+  "PieChatMessageBubble"
+ ],
+ "note": ""
+}

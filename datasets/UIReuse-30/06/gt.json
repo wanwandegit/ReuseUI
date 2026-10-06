@@ -1,0 +1,15 @@
+{
+ "set": "UIReuse30",
+ "page": 6,
+ "components": [
+  "VvWeekCalendar",
+  "VvHealthTaskList",
+  "VvCommunitySearchBar"
+ ],
+ "english_names": [
+  "WeekCalendarComponent",
+  "TaskListComponent",
+  "SearchBarView"
+ ],
+ "note": ""
+}

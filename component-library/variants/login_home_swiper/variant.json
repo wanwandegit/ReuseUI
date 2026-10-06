@@ -1,0 +1,52 @@
+{
+  "candidate_id": "login_home_swiper",
+  "display_name": "SwiperView",
+  "repository": "codelab-login",
+  "group": "cards_content",
+  "category": "image_carousel",
+  "grade": "B",
+  "original_source": "upstream_code/codelab-login/entry/src/main/ets/view/HomePage.ets",
+  "original_snapshot": "variants/login_home_swiper/original/HomePage.ets",
+  "preview_status": "context_only",
+  "preview_files": [
+    "variants/login_home_swiper/preview/SwiperView.png"
+  ],
+  "dependency_flags": [
+    "global_state"
+  ],
+  "relative_imports": [
+    "../viewmodel/MainViewModel",
+    "../common/constants/CommonConstants",
+    "../common/constants/StyleConstants",
+    "../common/utils/CommonUtils",
+    "../viewmodel/ItemData"
+  ],
+  "resources": [
+    "app.color.background",
+    "app.color.home_grid_fontColor",
+    "app.float.common_margin",
+    "app.float.common_margin_larger",
+    "app.float.common_text_size",
+    "app.float.grid_column_gap",
+    "app.float.grid_row_gap",
+    "app.float.home_cell_margin",
+    "app.float.home_cell_size",
+    "app.float.home_grid_padding",
+    "app.float.home_grid_radius",
+    "app.float.home_list_margin",
+    "app.float.image_list_radius",
+    "app.float.item_text_margin",
+    "app.float.list_margin",
+    "app.float.little_text_size",
+    "app.float.normal_text_size",
+    "app.float.swiper_radius",
+    "app.string.home_list",
+    "app.string.main_page"
+  ],
+  "migration_status": "pending",
+  "adapted_source": null,
+  "adapter_source": null,
+  "api23_compile": "pending",
+  "visual_preservation": "original_snapshot_preserved",
+  "adaptation_note": "replace MainViewModel and breakpoint storage with image items and layout parameters"
+}

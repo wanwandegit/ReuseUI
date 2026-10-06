@@ -1,0 +1,35 @@
+{
+  "candidate_id": "scan_icon_press",
+  "display_name": "IconPress",
+  "repository": "harmony-scan-kit",
+  "group": "basic_controls",
+  "category": "icon_action",
+  "grade": "A",
+  "original_source": "upstream_code/harmony-scan-kit/entry/src/main/ets/pages/customScanV2/view/IconPress.ets",
+  "original_snapshot": "variants/scan_icon_press/original/IconPress.ets",
+  "preview_status": "context_only",
+  "preview_files": [
+    "variants/scan_icon_press/preview/bottom_icon_action.png"
+  ],
+  "dependency_flags": [
+    "system_kit"
+  ],
+  "relative_imports": [
+    "../../customScan/constants/BreakpointConstants",
+    "../../customScan/constants/CommonConstants",
+    "../model/ScanLayout"
+  ],
+  "resources": [
+    "sys.color.font_on_primary",
+    "sys.color.ohos_id_color_button_normal_transparent",
+    "sys.color.ohos_id_color_click_effect_transparent",
+    "sys.color.titlebar_icon_background_color",
+    "sys.float.Body_S"
+  ],
+  "migration_status": "pending",
+  "adapted_source": null,
+  "adapter_source": null,
+  "api23_compile": "pending",
+  "visual_preservation": "original_snapshot_preserved",
+  "adaptation_note": "generalize resource and event parameters"
+}

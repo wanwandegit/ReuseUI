@@ -1,0 +1,111 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+
+# Tests and coverage
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+*.sw[pn]
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+*~
+
+# Claude Code local state (sessions and transient JSON; not project infrastructure)
+.claude/sessions/
+.claude/*.json
+
+# Docker data (bind mount, not tracked)
+data/
+
+# ── Graph pipeline artifacts (produced by the build, not tracked) ──
+**/graph_structure.json
+**/nesting_constraints.json
+RAG_System/data_pipeline/graph_data/*/structure_csv/
+**/API_Layer/
+**/Component_Layer/
+
+# ── Vector database (generated at runtime, not tracked) ──
+**/vector_db/
+**/chroma.sqlite3
+
+# ── Evaluation artifacts (not tracked) ──
+uid_mapping.json
+_resolved
+**/reports/*.json
+RAG_System/evaluation/testsets/structure_csv/
+
+# ── eval_custom_lib scratch work directory (not tracked) ──
+RAG_System/eval_custom_lib/_workdir/
+
+# ── Distillation cache (generated at runtime, not tracked) ──
+**/.distill-cache/
+
+# ── Documentation sources (large, not tracked) ──
+**/docs/
+# Exception: the shipped component library keeps its docs
+!component-library/docs/
+!component-library/docs/**
+
+# Agent output
+output*/
+
+# Temporary extraction directory
+temp_sketch_adjust/
+
+# Agent run artifacts
+agent_out*/
+agent_opt*/
+product_list_page.ets
+dummy_for_codeblock.txt
+
+# Probe / scratch files
+_streamjson_test03_rag.jsonl
+.tmp_probe_*.py
+
+# Resident service and pipeline run artifacts
+*.pid
+kg_server.log
+vcl_test06/
+vcl_test06_run.log
+
+# Evaluation report artifacts
+RAG_System/evaluation/reports/
+RAG_System/_target_index.txt
+
+# Benchmark run artifacts
+RAG_System/evaluation/compile_benchmark/results/
+RAG_System/data_pipeline/graph_build_modifications.md
+
+# Reasonix desktop tool cache
+.reasonix/
+
+# Temporary debug scripts
+test_annotate.py
+_fixtest/
+_t2.json
+_up.txt
+test_adapter_flow.py
+test_toolbar_extract.py
+
+# Dataset: ArkUI engine source used as the custom component-library source (large, not tracked)
+arkui_ace_engine/
+
+# Graph build artifacts (produced by graph_gap_backfill / sdk_import_index / build_layered_graph)
+RAG_System/data_pipeline/graph_data/arkui/graph_structure.json
+RAG_System/data_pipeline/graph_data/arkui/nesting_constraints.json
+RAG_System/data_pipeline/graph_data/arkui/sdk_import_index.json
